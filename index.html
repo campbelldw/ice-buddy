@@ -1,0 +1,2831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Ice Buddy by Apex North Mfg</title>
+
+  <!-- Android / Mobile Web App (PWA) Meta Tags -->
+  <meta name="application-name" content="Ice Buddy by Apex North Mfg" />
+  <meta name="theme-color" content="#0284c7" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Ice Buddy" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <!-- iOS ignores SVG touch icons, so a PNG is embedded -->
+  <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAtKADAAQAAAABAAAAtAAAAABW1ZZ5AAAZDklEQVR4Ae1dCZBV5ZU+b3+90bI0zdI20mCw2ARXKCJCLHEXTWlwSg2pMo4TJ0zG1GSZGpMYx6lJYlUcw2QyjrEmzIQaKTMq7mIZ0BlKUVFCAyMojY0tewMNvbz9zflu87Btenl97z3//d/t/1S9eu/dd+//n/Odr2//9/znP3+gunZ6nowYBHyCQNAndhgzDAIWAobQhgi+QsAQ2lfuNMYYQhsO+AoBQ2hfudMYYwhtOOArBAyhfeVOY4whtOGArxAwhPaVO40xhtCGA75CwBDaV+40xhhCGw74CgFDaF+50xhjCG044CsEDKF95U5jjCG04YCvEDCE9pU7jTGG0IYDvkLAENpX7jTGhA0E9hDIR2KUGzmectU1lKsaQ/kR/Kqopny88tSrnPKhCFGIIQ6egjmXIcpmKJBNUyDRya/27ldHGwVOHKHgSX61Habgsf0USCftKTbMrzKELoIA+XCUsrUNlJ0wlXI1kyg75myLwBQIFHF1j1OCUSJuC6uS8+XVPX7o9TGftwgeOvIpBQ83U2jfxxQ62ESBTKrXieZrbwQCZtV3b0iYbEzUHBM4M2kWZepnUG7sJL7Lhs48UeWRXJaCh5opvHc7hZsbKQiCM/GNfBEBQ+hTeOQDQcqePZ3S515MmYY5RDx00Fp4uBJu2kKRj96l0Kc7mNw5rdVVpdywJzSGD+kZC5nIlxCVaU7i/ljR1c7Efoci298kDFOGswxLQuf5IS0zbR6lZi3iocVkX/k/eHAPRRvXU3jnJgrgIXSYybAidD5WYZE4PfsKKyLhZ18HOHIS2fo6k3sDBZIdfjb1C7YNC0Lno2WUmruEUnOuJOLPw0pSXRTd8hpFP1hHAf7sd/E1oTG0SM29klIXXMMPeRV+9+XA9iU6KPr+y0zs13w9FPEtodNTLqTkglspzxMfRj5HIMATN7GNT1Fk9+bPD/rok+8IneMZu8Ti5ZStn+4jN7lvSmjvDoqvX0VBnqH0k/iG0JgMSc9ZQslLlxLxtLSRIhDg6fXYprUU2cLja59M0viC0Lgrdy25m3LjpxbhRXNKbwSC+z+msnWP++JuXfKETk+bT4lFd3D0It7bT+b7UBDgCEh8w2qK7HxrKFdpd27JEhoRjOSi261ZPu1QLWGFMNsYY2KX6qRMSRI6VzmKuq6913ezfLr8HWC2seylX1Ow/ZguKhWtR8kROstT1V3Xrxg4/bJo882J/SEQ6GyjshdWctrqnv5O0fJ4SRE63TCXEvzwZ6IYirjEUZA4PyxGmj5Q1KHzbkpmCVZq5uWU4GGGIbNzpxfdAoc/gTmwLxUpiRUrKcSXL1tWKpj6S0/OE08u/jqvtIlxTsg67W3T/g6dvOg6Q2YNaIQbCnyhu2hNaNyZU/O/qjuGw0Y/+AI+0Vm0HXJg3FZqw4yKSJDOOStGdVVRGl0WplH8KgsHKRrqvm+ksjnqyuToaFeGWvnVcjJFnxxPUke6dJZPWT7JJCm67Q0tea0loRHNSGL2T2MZWxGhBXVVNK+ukmaPLbde4yp5VbcNOdCeoq2HOq3X2y3ttLHlJB3qSNtoSc0l8E2g84SW0Q/twnaIM3fe/D0toxkg8A1fGknXTDmLZjKJJWUbE/zl3cfp+V3HLIJL9mWrbQ7plT/zsHZxaq0IjRnAzmU/4kmTEbYwlrho2ug43TVnLN02fQxNHGHvDuxUr89OpOjJHUfoiS2HaGdrwmlzrl2PyZfyNQ/xjOJR19p02pA2hEZuRuctP9RiOhvlY3Anvu/S8bSwXp8/Ljj7zb0n6JFN++k5vnPrIJgmL//Dz7TJ/dCG0ImvLPc80QhEXjZ9NP14YR1NG6332sOdrV304JsttGZHq1WJyUtyI6Ep/sdVXqpwum8tCG2lgC755mmlvPiwsL6KVl41WXxs7LZtGGuveHUP37lPut30kNqLr/utFqmnnsehrSVTnAbqlSBaserGKbT+zhklR2ZghodT6A4bYItXkmAfwpdeSyheWfOAV0pg2VTXDd+h/Fm1nqhwzwVj6dlbp9ElE6s86d/NTmfXVtDd/PB6PJmhzfs9qMPBlVYRoYr830bC0M0r8ZTQ6blXUWbGZcptr46FaPVN59LfzJ9AcZ748IvAluvOHWnFxF9tOk7JrNpijvmqUVz7I0GhA7s9g9Qzb+Lfk7WgVbHpF42voPe/OYtuPm+U4p7VdQfbYCNsVS3wqZdDD88IjVIDqlNB75pTQ/+7fAZPT/t//SFshK2wWakg5RS+9Ug8ITSKwKium/F3CybSv103hSKn8io8wltpt7AVNsN2lQLfwsdeiHJCW4tbuaKRKsEDyqNLzqEHF52tqkvt+oHtwEDlw5pVtYony1SLckKj1pyq8lxw4KqlU+nbF49Tjat2/QEDYKGK1PAxfK1alBLaqgKKwomK5J/4rnT7TO9jo4rMHbQbYAFMVAmKZMLnKkUpoVHSVlUVUIwbzZ35TCoBE2Vjaq74avn8TDXEjigjtFVsXNFqBzzZD+cx82BsATaqoh+oyQ3fqxJlhMb2DyrKdSH2+uurJ6vCr2T7AUZK4tQoNg/fKxIlhEZkA9tASAtmANd89dxhFZqziylCesAKmEmLtQWIooiHEkJjgx7ssiotT1w/ZVhMmriFIyZfgJm0wPfggApRQmgV/3KQaOTn6WwpMgAzYCctKjgAG8QJjX0ApbdOQ9rkPy6ul/aJb9sHdtKpp+AAuCAt4lM52NRSWh6+op6q4+KmDGpGZv9+6nz7bUpu20bpPXso3dxMufZ2ynV0p3MGKyooWFlJkUmTKDJ5MsVmzqTyefMoPH78oG1LngDsgOHy52Sz5MCF0BurJU0h0RUr2G64/a5HRHdoxUoTJLh7JemWFjr53HPU/vzzlG5qsqVGpKGBKm+4gaqWLqXIRLV5Fz0VXvyf22VXvvCOt5VP3Ce6jbMooTP1M6lr6X09MXP1M6Zxt9w925OVJskPP6Rjv/kNdbz6Ku9271LeMS94qLjqKhr5rW9R7LzzXMWqmMawnGvO41tF1yiWrX2Ewnu3FaOOrXNEx9DYCF5SbpsxWjmZM62tdOgHP6AWvpt2vPKKe2QGUPyHgTbRNvpAXyoFy7mAqaRIc0KM0FheleEKSFKCu/OPLquTar7PdttffJE+5TvoyWef7fN3Nw+iD/SFPlUKMJVMYMo0zCFwQ0rECJ2rbRDN20DdDFWlBvLpNB3+yU/o4He/S7mT6lZXoy/0ib6hgwoBpsBWTOKVHPVibgiJGKEzk2YJqdzdLIrAqBBEKPbfcw+dePJJFd312Qf6hg6FaEmfJ7l4UBpbSW7IEbpeLvKA8lwqKhqBQPu+8Q3q2rjRRbrYawo6QBcVpAa2wFhKMoLcECF0Phyl3NhJUnhYtebEGj/VMP7FH1ixgpJbt0p3VXT70AU6qRh+oJ6flIAb4IiEiBA6izFSUC7pBYUTpeXIQw9pcWfubSfu1NBNWkQxZm5YHBEwQobQE6YKqNrdJEraSlcBRWTByzHzYOBBN+noBzAG1lKSFeKICKFzNXLDDdEncPYeYr+IKugu0FE6Ti2JtRRHRAgtmYSCYuOScvQXv1AamrNrC0J60FVSJLGW4ojrhM5zoZG8UNE+ZIRJVs7HdLaKSRO3SAhdobOUAGupLDxwBFxxW1wndG7UBCKhmSDJMR2ARW5GqYm0zmKYM0csrrgMuPuEFro7w25s0CMlyJqzEo2kOhBqFzpDdymRxFyiBp7rScS5KrmQ2vmCG/UgBdS1rDlmV9n8+VR57bUUv+giCtd2lwvOHDxIiffeo/aXXqKut95yh4Oc0ATdR93L20YLCHb4khIJrrhOaKnxM0CdJQgu8pndECTv13CcuOySS85oLsp5z3iN+NrXqOudd+jw/fdbiwDOOHGIB6B7KRJagiuuDzmkFsNiU0u7+wAOxg+sNLGbnN+z7fiFF9LEp57qk8w9z8NnEB7n4hqnAt1hg4QAc2AvIRJccV3TPGdTSQh2aJUSLJtyKrgzj+OHylB18avbcS6uwbVOxQ0b+tNBCnsJrpQMobHdsJQkGxsdN41hxlDIXOgQ1+Bap+KGDf3pIIV9iRBa5iECe2dLCRa0OhE8APY1Zi62TVyLNpyIUxsG6lsK+3zcfa64f4fmzWMkBBvBS0l6715HTSOa4VSctuHUhoH0l8I+L8AV1wlNIRnilQlu7oNSA04EoTmn4rQNpzYMpL8Y9gJccZ/QQjXMolyLTUqcJs0X4sxO9HPahlMbBtJdDHsBrsixZCCEzG8GASEE3Cd0LiOiaiqbE2kXjaKikRPBDKBTcdqGUxsG0l8MewGuuE/orAyhuzKChObyXE4E09lOxWkbwSq5ZHwx7AW44jqhA1mZ5fZHu2T+UEDESH29Iz4iN8OpOG3DqQ0D6S+FvQRX3Cd0onMgbGz/1ipJaC6c6ESQaITcDLuCa50mK6H4o5RIYR8Q4IoAoZ2FwPpzSsvJVH8/OT4em+W8hggSjbJtbUPWBdfgWqeCSqZSIoV9IOE+V0qG0J8cT0r5yypp67RxlM49wEUWh0JqnItrcK1TQVleKZHCvjQI3TH0u1QxjuhI5+hAu8xdGvWZUdLWqSQ2b6bPbr21qOEHhhk4F9c4FeguVWMamAN7CQkIcMX1ab3AiSMStlttbuVyr1IppKjPfOzRRx3rjrvtvjvvVJfgzxpDdykB5lIiwRXXCR08KUvoJQ0yq76rbryRjv3qV66tWrEeFN1alTIQo3htHgqlS4kkoSW44voYOih4h367xf2HiAIRInV1VrHxwvdSeUeBdMmq/5KYB9sOuw6z+4Q+us+1u1xvaze2yJayReX8UhNpncUw57WQwWPur7JxndCBdJIkxkYg2qGONGHbBCnBNhBVN90k1bzr7UJXya0rgDUwlxBwBFxxW1wnNBQMHfnUbT1Pt/fy7uOnP0t8GPX975PkNLJbOkNH6CopklhLcUSE0MHDzuOq/Tnq+V3H+vvJlePh0aOp5qc/daUtyUagI3SVFEmspTgiQujQvo/FcMaY7rMTMvHogtKV111HI267rfBVu3foBh0lBRiLjZ9ZcSmOyBD6YBNRLiuG95M75EKDBaXH8HR02YIFha/avEMn6CYtohgzN0LgiICIEDqQSVHwkNyw44kthwSg+GKTgUiExq1cSbHZs7/4g4ffoAt0gm7SIokxuAGOSIgIoaFoeO92CX2tNne2JnjH0xNi7RcaRtL8hN/9Tos7Ne7M0EUykb9gN7AFxlIiyQ05Qjc7r3UxEKCPbHI/htlXfyDQ+Mce83RMjTEzdFBBZmAgjW1YkBtihA5ijCSQHlggHZ7Ad7Z2Fb6KvuNfPKIKtb/8pdKQHkJz6BN9qxhmAERgKhndACcsbgh5TIzQAZ4JCjdtEVKbJyO55QffbBFrv6+GEVk4m8vXqph8QR/oSzqa0dtOYApspQScADekRIzQUDjy0btSelvtrtnRKjpz2JfyiP2O/fnPqW7tWqq4+mp3i7tzohHaRNvoQzrO3Nu+Rp4ZBKaSIs0J17PteoIR+nQHURcnFJVV9jzs2mf8na94dQ+tv3OGa20W2xCmnMdxuimKjaM+M0ra2q1ginxmpIAi4w9JUl7JXzGWcvdOtoq5YHFC0MBAde10URsSl99O6dlfETSBaNWNU+iOWTWifRTTOEraogooCiei1hzKc6GiUaEIDB7qgrzCHAtasQYQS7+w0kQqOb8YnQvn/L7xMC1/bnfhq8h7ZOsfKf7GapG2C42KExq7HXX+2QOF/kTesbHNh39xPlXHRf/hiOiuQ6NtiQyd969/EktEKthY/l8PiOb5oB/RMTQ6QBJK8OAefBQTZIT97fq9Yu37vWFgJ5VVV8AOHJBKSCr0gXdxQqOTaON6vInKY+8fomc+PCrahx8bB2bATlpUcAA2KCF0eOcmklgQ2dsJd72wmz45LjfD1bu/Uv8OrICZtMD34IAKUULoANcwi2x9XdyetmSWlj39EaUF6+CJG6GoA2AErICZtMD34IAKUUJoGBJt3ECUkp/Ze29/B/3lK7JjdhWOke4DGAErcWGfqxpuwBZlhA4kOyi65TVx/NDBE1sO0483yK2aUWKEYCfABhipEPg8kJRbNtfbBmWERsfRD9ZxfoeCuwL39Q8bP6N/fvdAb3uH/XdgAmyUCPva8rmSzro7UUroAP79vP+yMvP+et0ntHqb/GIAZQY57AhYABNVAl/D5ypFKaFhWPQD/hckUI+hL9AwBbp87cfmTs044M4MLICJCoGP4WvVopzQeNqNbXxKmZ1w4Hf4rjScx9SwHRioIjOcCx+rimz0JJNyQqPzyO7NFNrLiUsKBePGP39x97AK6SE0B5uVjZlP+RO+hY+9EE8IDUPj61cRCRQaGQhEPNl/edX2YTH5gkkT2KoqmnEad/ap5dvTB9R+8IzQqIEX27RWrbXcG2KvF/y20dfT5JjOho1K4sy9PAifStY37NXdGV89IzQ0iWxZR8H9cjU8zrD21AHMjt3y37vo3pebCJlmfhHYAptgm4oZwN64wZfwqZcSilfWPOCVAgHuONzyIaWnf5nT8iLK1djMd+t/33qYxnH66ezaCuX9u9kh8pmXPrWLV8PLFrTsV2cOz5Wv5TWXCidR+tLFU0JDIcwiBduPUWbKBX3pJ34M1emf3XmMNjS30UXjKwm51aUkKKi47Old9Og7B8Qq7ReDR/z1VRTet6uYU0XP8ZzQsC7UygszK0dSbuwkUWMHary5LcVplAdp19EumlFTTmPK9SY2VmdjkuTbr3xC0N1LiWx/k2LvveClCqf7Fl+xcrqnQT7ked/nzlt+SLnayYOcKf8zhkI3fGkk3XfpeFpYP0K+wyH0gCIwqJuBUgMq48r9qYjE/fI//MyTmHNfOmlDaCiXqxxFncvup3x5dV+6enJs2ug43TVnLN02fQxNHBH1RAcUTkStOZTnkqxoNFTjAp1tVL7m760h41CvlTpfK0LDyCzfoTtv/h6HQGJSNttud0FdlXXnvmbKWTRzbLntdoq5EGNj1GfGnViyCmgxuvR5Dseby595mIsu7unzZ68OakdoAJFumEuJa+/lJ0ZPo4oD+gQPjyD4vLpKOp/JPYtfdnfowtZpqInxJ35hTxMQWHqN34DGDfZjPkfxl/6FIk0fDHam8t+1JDRQSM28nJKLv64cECcdVkSCdM5ZMaqritLosjCN4ldZOEjRUPcfZoqnorERPPbOxnbD2KEVm1pK7QPoxJaBro2t/w+KbntjoFM8+01bQgOR1JwllLxsmWfgmI7PRCD2P2t4oYa3kydnavX5EX3/p7OOAC761tOfa2s+eYoAfKEzmQGO1oSGgrH3XiTcFYx4iwB8AF/oLiVRasi6K2SSlFx0h9YPiro725Z+/AAY2/B7bcfMvW0qCUJDaTyEBDpPUGLJ3VqG9HoD64vvSAVd97iW0Yz+8NX6obAvpRGn7rp+hVaTL33pWerHMGlS9sJK7eLMg+FacoSGQZhR7OI4tQ7T5IMBXIq/Yzq7jOPMwfbSK61WkoQGSZD7kVzEpXpnLCxFzmirs5VotGG1NrkZQwWqZAldMDQ9bT4lmNgULSscMu92EOB85jgTObLzLTtXa3NNyRMaSOZGjKEufljMjZ+qDbClpAhWmpTxw5+XS6fcwssXhAYYed6fJI2ZxUuXmihIsezgKAbWAGLZlORGPsWq48Z5viF0AQzcrROLl1O2fnrhkHnvAwGUGsDqbD/clXua5ztCF4xLT7mQkgtupXx1TeGQeWcEUNEIRWC8qpsh7QTfEhrAIRKSmnslpS68lufQZfOXpR3luH0UTuRac1YpNkW1mh3rbKMBXxO6gEeeIyCpuUus7D2KxguHh8c7CmRySVtUAVVdONELgIcFoQvA5mMVlJq1iLeZu4LyFfos8yro5+Y7toFA5fxo4wZeWd/hZtNatzWsCF3wBIYimWnzLHL7bbYRs3wgcXjn2yU7OVLwk533YUnonkBhH0XMNqbPvURsx9ue/Yl85h1aIx+9Q5jlU7F1mogNLjU67AldwDHP6xezZ09nYl9MmYY5XE1SZjvnQn+O3xPthI3gsXc2thsOcJqnEY7iSG+NXIogY5ImV9tAmUmzKFM/o7sATjDkrSm5LAUPNVN473YKNzfyZqZNvpkMcRNYQ+gi0MyHo1xeoYGyE6ZSrmYSYZiS5wkcYuKLSD5PAa7Oau3Ce7iZQvs+5jROJnDG2wpJIra63KghtE1A81w3JDdqgpVHkqsaYxEckZM8D1W6X+WURwHKEK+h4IdQSxD/zWYokE1TINHJr/buF0ckQODgSX7h/eg+CvC0tJGhI2AIPXTMzBUaI6D9IlmNsTOqaYiAIbSGTjEq2UfAENo+duZKDREwhNbQKUYl+wgYQtvHzlypIQKG0Bo6xahkHwFDaPvYmSs1RMAQWkOnGJXsI2AIbR87c6WGCBhCa+gUo5J9BAyh7WNnrtQQAUNoDZ1iVLKPgCG0fezMlRoiYAitoVOMSvYRMIS2j525UkMEDKE1dIpRyT4ChtD2sTNXaoiAIbSGTjEq2UfAENo+duZKDRH4f8fGhBXDXo1xAAAAAElFTkSuQmCC" />
+  <link id="pwa-manifest-link" rel="manifest" href="./manifest.json" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            ice: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              700: '#0369a1',
+              900: '#0c4a6e',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Custom touch-friendly range slider styling for cold arena / gloved use */
+    input[type="range"].ice-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 10px;
+      border-radius: 9999px;
+      background: #cbd5e1;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .dark input[type="range"].ice-slider {
+      background: #334155;
+    }
+
+    input[type="range"].ice-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 28px;
+      height: 28px;
+      border-radius: 9999px;
+      background: #0284c7;
+      border: 3px solid #ffffff;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.35);
+      cursor: pointer;
+      transition: transform 0.12s ease, background-color 0.12s ease;
+    }
+
+    .dark input[type="range"].ice-slider::-webkit-slider-thumb {
+      background: #38bdf8;
+      border-color: #0f172a;
+    }
+
+    input[type="range"].ice-slider::-webkit-slider-thumb:hover,
+    input[type="range"].ice-slider::-webkit-slider-thumb:active {
+      background: #0369a1;
+      transform: scale(1.1);
+    }
+
+    .dark input[type="range"].ice-slider::-webkit-slider-thumb:hover,
+    .dark input[type="range"].ice-slider::-webkit-slider-thumb:active {
+      background: #7dd3fc;
+    }
+
+    input[type="range"].ice-slider::-moz-range-thumb {
+      width: 28px;
+      height: 28px;
+      border-radius: 9999px;
+      background: #0284c7;
+      border: 3px solid #ffffff;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.35);
+      cursor: pointer;
+      transition: transform 0.12s ease, background-color 0.12s ease;
+    }
+
+    .dark input[type="range"].ice-slider::-moz-range-thumb {
+      background: #38bdf8;
+      border-color: #0f172a;
+    }
+
+    /* Subtle icy sheet background pattern */
+    .ice-sheet-bg {
+      background-color: #f1f5f9;
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(2, 132, 199, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 88% 12%, rgba(14, 165, 233, 0.07) 0%, transparent 35%);
+    }
+
+    .dark .ice-sheet-bg {
+      background-color: #020617;
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(14, 165, 233, 0.12) 0%, transparent 45%),
+        radial-gradient(circle at 85% 15%, rgba(56, 189, 248, 0.08) 0%, transparent 40%);
+    }
+
+    /* Hide scrollbar on horizontal pill bars while keeping scrollability */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* ---------- iPhone support ---------- */
+    html {
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+    button, label, select, input {
+      touch-action: manipulation; /* no double-tap zoom on repeated taps */
+      -webkit-tap-highlight-color: transparent;
+    }
+    button {
+      -webkit-user-select: none;
+      user-select: none;
+    }
+    /* Keep content clear of the notch and home indicator */
+    body {
+      padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+    }
+    header {
+      padding-top: env(safe-area-inset-top);
+    }
+    #settings-modal, #install-modal {
+      padding: calc(1rem + env(safe-area-inset-top)) calc(1rem + env(safe-area-inset-right)) calc(1rem + env(safe-area-inset-bottom)) calc(1rem + env(safe-area-inset-left));
+    }
+    #settings-modal > div, #install-modal > div {
+      max-height: 100%;
+    }
+    #settings-modal .overflow-y-auto, #install-modal .overflow-y-auto {
+      overscroll-behavior: contain;
+    }
+    #toast {
+      bottom: calc(1.25rem + env(safe-area-inset-bottom));
+      max-width: calc(100vw - 2.5rem);
+    }
+    @media (pointer: coarse) {
+      /* Safari zooms the page when a focused field is under 16px */
+      input:not([type="range"]):not([type="checkbox"]), select {
+        font-size: 16px !important;
+      }
+      /* Safari shrinks native selects and date fields; draw them like the other fields */
+      select, input[type="date"] {
+        -webkit-appearance: none;
+        appearance: none;
+        min-width: 0;
+        min-height: 44px;
+      }
+      input[type="date"]::-webkit-date-and-time-value {
+        text-align: left;
+      }
+      select {
+        padding-right: 2rem !important;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%2364748b' stroke-width='2'%3E%3Cpath d='M6 8l4 4 4-4'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 0.6rem center;
+        background-size: 1.1rem;
+      }
+      [data-nudge] {
+        width: 40px !important;
+        height: 40px !important;
+      }
+    }
+    @media (max-width: 639px) {
+      /* Fit the brand and controls on one row so the sticky header stays short */
+      .header-row, .header-controls { gap: 6px !important; }
+      .header-row { flex-wrap: nowrap !important; }
+      .header-brand { gap: 8px !important; white-space: nowrap; }
+      .header-brand p { font-size: 10px; }
+      .header-controls > button { padding: 10px 8px !important; }
+      .header-controls [role="group"] button { padding: 8px !important; }
+      /* Swipe the logbook sideways instead of squashing its columns */
+      .logbook-table { min-width: 760px; }
+    }
+  </style>
+</head>
+<body class="ice-sheet-bg text-slate-900 dark:text-slate-100 font-sans antialiased min-h-screen flex flex-col transition-colors duration-200">
+
+  <!-- ======================================================================= -->
+  <!-- TOP HEADER & NAVIGATION BAR                                             -->
+  <!-- ======================================================================= -->
+  <header class="bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b border-slate-200 dark:border-slate-800 sticky top-0 z-30 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+      <div class="header-row flex flex-wrap items-center justify-between gap-3">
+        <!-- Brand & Title -->
+        <div class="header-brand flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-slate-900 dark:bg-slate-800 border border-slate-700 flex items-center justify-center shrink-0 shadow-sm">
+            <svg class="w-7 h-7" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <circle cx="18" cy="18" r="14" fill="#0284c7" />
+              <circle cx="18" cy="18" r="9.5" fill="#ffffff" />
+              <circle cx="18" cy="18" r="5" fill="#dc2626" />
+              <circle cx="18" cy="18" r="1.8" fill="#ffffff" />
+            </svg>
+          </div>
+          <div>
+            <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
+              Ice Buddy
+            </h1>
+            <p class="text-[11px] sm:text-xs text-sky-600 dark:text-sky-400 font-bold tracking-tight">
+              By Apex North Mfg
+            </p>
+          </div>
+        </div>
+
+        <!-- Global Controls: Unit Toggle, Shed Dark Mode, Install App, Club Calibration -->
+        <div class="header-controls flex items-center gap-2">
+          <!-- °F / °C Toggle -->
+          <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-1 border border-slate-200 dark:border-slate-700" role="group" aria-label="Temperature Unit">
+            <button id="unit-btn-F" type="button" class="px-3 py-1.5 text-xs sm:text-sm font-bold rounded-lg transition-all">°F</button>
+            <button id="unit-btn-C" type="button" class="px-3 py-1.5 text-xs sm:text-sm font-bold rounded-lg transition-all">°C</button>
+          </div>
+
+          <!-- Shed Dark Mode Toggle -->
+          <button
+            id="theme-toggle-btn"
+            type="button"
+            title="Toggle High-Contrast Shed Dark Mode"
+            aria-label="Toggle Dark Mode"
+            class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-sky-50 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-amber-300 transition-colors"
+          >
+            <svg id="theme-icon-moon" class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+            </svg>
+            <svg id="theme-icon-sun" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+          </button>
+
+          <!-- Install Android App Trigger -->
+          <button
+            id="install-app-btn"
+            type="button"
+            title="Install Ice Buddy"
+            aria-label="Install Ice Buddy"
+            class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs sm:text-sm font-bold shadow-sm transition-colors"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+            <span class="hidden md:inline">Install App</span>
+          </button>
+
+          <!-- Club Settings Modal Trigger -->
+          <button
+            id="open-settings-btn"
+            type="button"
+            class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-sky-50 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-bold text-slate-700 dark:text-slate-200 transition-colors"
+          >
+            <svg class="w-4 h-4 text-sky-600 dark:text-sky-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            <span class="hidden sm:inline">Club Setup</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Primary Workspace Navigation Tabs -->
+      <nav class="mt-3 pt-2.5 border-t border-slate-100 dark:border-slate-800 flex items-center gap-1.5 overflow-x-auto no-scrollbar" aria-label="Main Tabs">
+        <button data-tab="calculator" type="button" class="nav-tab shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2 transition-all">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+          Pebble Advisor
+        </button>
+        <button data-tab="tools" type="button" class="nav-tab shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2 transition-all">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+          On-Ice Timers
+        </button>
+        <button data-tab="troubleshooter" type="button" class="nav-tab shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2 transition-all">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" /></svg>
+          Troubleshooter
+        </button>
+        <button data-tab="logbook" type="button" class="nav-tab shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2 transition-all">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
+          Draw Logbook
+          <span id="logbook-count-pill" class="px-1.5 py-0.5 text-[11px] font-extrabold rounded-full bg-sky-100 dark:bg-sky-900/60 text-sky-700 dark:text-sky-300">2</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ======================================================================= -->
+  <!-- MAIN WORKSPACE CONTAINER                                                -->
+  <!-- ======================================================================= -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-5">
+
+    <!-- ===================================================================== -->
+    <!-- TAB 1: PEBBLE & APEX ADVISOR CALCULATOR                               -->
+    <!-- ===================================================================== -->
+    <div id="tab-calculator" class="tab-panel space-y-5">
+
+      <!-- Presets & Sheet Selector Bar -->
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-3.5 sm:p-4 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+        <!-- Quick Presets -->
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-400 mr-1">Presets:</span>
+          <button type="button" data-preset="ideal_club" class="preset-btn px-2.5 py-1.5 text-xs font-bold rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-sky-50 dark:hover:bg-sky-900/40 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-colors">Ideal Club</button>
+          <button type="button" data-preset="championship" class="preset-btn px-2.5 py-1.5 text-xs font-bold rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-sky-50 dark:hover:bg-sky-900/40 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-colors">Championship Keen</button>
+          <button type="button" data-preset="warm_humid" class="preset-btn px-2.5 py-1.5 text-xs font-bold rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-red-50 dark:hover:bg-red-900/40 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-colors">Warm &amp; Humid</button>
+          <button type="button" data-preset="cold_dry" class="preset-btn px-2.5 py-1.5 text-xs font-bold rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-amber-50 dark:hover:bg-amber-900/40 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-colors">Cold &amp; Dry</button>
+        </div>
+
+        <!-- Sheet-by-Sheet Selector -->
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-2 lg:pt-0 border-t lg:border-t-0 border-slate-100 dark:border-slate-800">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-400 shrink-0 mr-1">Sheet:</span>
+          <div id="sheet-selector-bar" class="flex items-center gap-1.5">
+            <!-- Populated dynamically by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Two-Column Calculator Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+        <!-- LEFT COLUMN: Shed, Performance & Ice-State Controls -->
+        <section class="lg:col-span-5 space-y-5" aria-label="Ice Shed Inputs">
+
+          <!-- CARD A: Core Shed Thermodynamics -->
+          <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-5 space-y-5">
+            <div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-2.5">
+              <h2 class="text-sm font-extrabold uppercase tracking-wider text-slate-700 dark:text-slate-200 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-sky-500"></span>
+                1. Shed Thermodynamics
+              </h2>
+              <span id="active-sheet-offset-pill" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                Base Plant
+              </span>
+            </div>
+
+            <!-- Ice Surface Temp -->
+            <div class="space-y-2">
+              <div class="flex items-center justify-between gap-2">
+                <div>
+                  <label for="ice-temp-slider" class="text-sm font-semibold text-slate-700 dark:text-slate-200">Ice Surface Temp</label>
+                  <span id="effective-ice-sub" class="block text-[11px] font-semibold text-sky-600 dark:text-sky-400 hidden"></span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" data-nudge="ice:-1" aria-label="Decrease ice temp" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 font-bold">−</button>
+                  <span id="ice-temp-readout" class="min-w-[4.75rem] text-center px-2.5 py-1 rounded-lg bg-sky-50 dark:bg-sky-950/60 border border-sky-200 dark:border-sky-800 text-sky-900 dark:text-sky-200 font-extrabold text-sm tabular-nums">24.0°F</span>
+                  <button type="button" data-nudge="ice:1" aria-label="Increase ice temp" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 font-bold">+</button>
+                </div>
+              </div>
+              <input id="ice-temp-slider" type="range" class="ice-slider" min="15.0" max="30.0" step="0.1" value="24.0" />
+              <div class="flex justify-between text-[11px] font-medium text-slate-400 tabular-nums">
+                <span id="ice-min-label">15.0°F</span>
+                <span id="ice-sweet-label">Sweet Spot: 23–25°F</span>
+                <span id="ice-max-label">30.0°F</span>
+              </div>
+            </div>
+
+            <!-- Room Air Temp -->
+            <div class="space-y-2 pt-3 border-t border-slate-100 dark:border-slate-800">
+              <div class="flex items-center justify-between gap-2">
+                <label for="air-temp-slider" class="text-sm font-semibold text-slate-700 dark:text-slate-200">
+                  Room Air Temp <span class="text-xs font-normal text-slate-400">(Chest)</span>
+                </label>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" data-nudge="air:-1" aria-label="Decrease air temp" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 font-bold">−</button>
+                  <span id="air-temp-readout" class="min-w-[4.75rem] text-center px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-extrabold text-sm tabular-nums">42.0°F</span>
+                  <button type="button" data-nudge="air:1" aria-label="Increase air temp" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 font-bold">+</button>
+                </div>
+              </div>
+              <input id="air-temp-slider" type="range" class="ice-slider" min="30.0" max="65.0" step="0.5" value="42.0" />
+              <div class="flex justify-between text-[11px] font-medium text-slate-400 tabular-nums">
+                <span id="air-min-label">30.0°F</span>
+                <span id="air-sweet-label">Target: 40–45°F</span>
+                <span id="air-max-label">65.0°F</span>
+              </div>
+            </div>
+
+            <!-- Relative Humidity -->
+            <div class="space-y-2 pt-3 border-t border-slate-100 dark:border-slate-800">
+              <div class="flex items-center justify-between gap-2">
+                <label for="rh-slider" class="text-sm font-semibold text-slate-700 dark:text-slate-200">Relative Humidity (%)</label>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" data-nudge="rh:-1" aria-label="Decrease RH" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 font-bold">−</button>
+                  <span id="rh-readout" class="min-w-[4.75rem] text-center px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-extrabold text-sm tabular-nums">48%</span>
+                  <button type="button" data-nudge="rh:1" aria-label="Increase RH" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 font-bold">+</button>
+                </div>
+              </div>
+              <input id="rh-slider" type="range" class="ice-slider" min="15" max="90" step="1" value="48" />
+              <div class="flex justify-between text-[11px] font-medium text-slate-400">
+                <span>15% (Dry)</span><span>45–55%</span><span>90% (Humid)</span>
+              </div>
+            </div>
+
+            <!-- Water Purity (TDS ppm) -->
+            <div class="space-y-2 pt-3 border-t border-slate-100 dark:border-slate-800">
+              <div class="flex items-center justify-between gap-2">
+                <div>
+                  <label for="tds-slider" class="text-sm font-semibold text-slate-700 dark:text-slate-200">Water Purity (TDS)</label>
+                  <span id="tds-tier-label" class="block text-[11px] font-bold text-emerald-600 dark:text-emerald-400">RO / DI Purified</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" data-nudge="tds:-5" aria-label="Decrease TDS" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 font-bold">−</button>
+                  <span id="tds-readout" class="min-w-[5rem] text-center px-2 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-extrabold text-sm tabular-nums">8 ppm</span>
+                  <button type="button" data-nudge="tds:5" aria-label="Increase TDS" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 font-bold">+</button>
+                </div>
+              </div>
+              <input id="tds-slider" type="range" class="ice-slider" min="0" max="300" step="1" value="8" />
+              <div class="flex items-center justify-between gap-1.5 pt-0.5">
+                <button type="button" data-tds-quick="5" class="flex-1 py-1 text-[11px] font-bold rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-sky-50 dark:hover:bg-sky-900/40 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700">RO (~5)</button>
+                <button type="button" data-tds-quick="45" class="flex-1 py-1 text-[11px] font-bold rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-sky-50 dark:hover:bg-sky-900/40 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700">Filtered (~45)</button>
+                <button type="button" data-tds-quick="180" class="flex-1 py-1 text-[11px] font-bold rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-amber-50 dark:hover:bg-amber-900/40 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700">Tap (~180)</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD B: Target Performance & Stone Condition -->
+          <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-5 space-y-5">
+            <div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-2.5">
+              <h2 class="text-sm font-extrabold uppercase tracking-wider text-slate-700 dark:text-slate-200 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-indigo-500"></span>
+                2. Target Speed, Curl &amp; Stones
+              </h2>
+            </div>
+
+            <!-- Target Rock Speed -->
+            <div class="space-y-2">
+              <div class="flex items-center justify-between gap-2">
+                <div>
+                  <label for="speed-slider" class="text-sm font-semibold text-slate-700 dark:text-slate-200">Target Rock Speed</label>
+                  <span class="block text-[11px] text-slate-400">Hog-to-Hog Tee-Line Draw</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" data-nudge="speed:-1" aria-label="Decrease speed" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 font-bold">−</button>
+                  <span id="speed-readout" class="min-w-[4.75rem] text-center px-2.5 py-1 rounded-lg bg-sky-50 dark:bg-sky-950/60 border border-sky-200 dark:border-sky-800 text-sky-900 dark:text-sky-200 font-extrabold text-sm tabular-nums">14.2s</span>
+                  <button type="button" data-nudge="speed:1" aria-label="Increase speed" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 font-bold">+</button>
+                </div>
+              </div>
+              <input id="speed-slider" type="range" class="ice-slider" min="12.5" max="16.0" step="0.1" value="14.2" />
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] text-slate-400">12.5s (Heavy)</span>
+                <span id="speed-tier-badge" class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold border">Standard Club</span>
+                <span class="text-[11px] text-slate-400">16.0s (Keen)</span>
+              </div>
+            </div>
+
+            <!-- Target Curl (Feet) -->
+            <div class="space-y-2 pt-3 border-t border-slate-100 dark:border-slate-800">
+              <div class="flex items-center justify-between gap-2">
+                <div>
+                  <label for="curl-slider" class="text-sm font-semibold text-slate-700 dark:text-slate-200">Target Curl</label>
+                  <span class="block text-[11px] text-slate-400">Draw-weight lateral break</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" data-nudge="curl:-1" aria-label="Decrease curl" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 font-bold">−</button>
+                  <span id="curl-readout" class="min-w-[4.75rem] text-center px-2.5 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200 dark:border-indigo-800 text-indigo-900 dark:text-indigo-200 font-extrabold text-sm tabular-nums">4.5 ft</span>
+                  <button type="button" data-nudge="curl:1" aria-label="Increase curl" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 font-bold">+</button>
+                </div>
+              </div>
+              <input id="curl-slider" type="range" class="ice-slider" min="2.0" max="7.0" step="0.5" value="4.5" />
+              <div class="flex justify-between text-[11px] font-medium text-slate-400">
+                <span>2.0 ft (Straight)</span><span>4.0–5.0 ft (Classic)</span><span>7.0 ft (Swingy)</span>
+              </div>
+            </div>
+
+            <!-- Stone Running Band Condition -->
+            <div class="space-y-3 pt-3 border-t border-slate-100 dark:border-slate-800">
+              <div class="flex items-center justify-between gap-2">
+                <span class="block text-sm font-semibold text-slate-700 dark:text-slate-200">Stone Texturing Profile</span>
+                <span id="stone-status-badge" class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold border bg-sky-100 dark:bg-sky-900/50 text-sky-800 dark:text-sky-200 border-sky-200 dark:border-sky-700">
+                  Mid-Season &bull; 21d ago
+                </span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                <div>
+                  <label for="stone-date-input" class="block text-[11px] font-bold text-slate-500 dark:text-slate-400 mb-1">Date Textured</label>
+                  <input id="stone-date-input" type="date" class="w-full rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-2.5 py-2 text-xs font-semibold text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-sky-500" />
+                </div>
+                <div>
+                  <label for="stone-method-select" class="block text-[11px] font-bold text-slate-500 dark:text-slate-400 mb-1">Method</label>
+                  <select id="stone-method-select" class="w-full rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-2.5 py-2 text-xs font-semibold text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-sky-500">
+                    <option value="hand" selected>Hand / Blue Hone</option>
+                    <option value="machine">Rotary / Power Cup</option>
+                    <option value="diamond">Diamond / SiC Disc</option>
+                    <option value="touchup">Light Scratch Touch-Up</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="stone-grit-select" class="block text-[11px] font-bold text-slate-500 dark:text-slate-400 mb-1">Paper Grit</label>
+                  <select id="stone-grit-select" class="w-full rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-2.5 py-2 text-xs font-semibold text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-sky-500">
+                    <option value="60">60 Grit (X-Coarse)</option>
+                    <option value="80">80 Grit (Coarse)</option>
+                    <option value="100" selected>100 Grit (Standard)</option>
+                    <option value="120">120 Grit (Fine)</option>
+                    <option value="150">150+ Grit (Polished)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Draw Type -->
+            <div class="space-y-2 pt-3 border-t border-slate-100 dark:border-slate-800">
+              <span class="block text-sm font-semibold text-slate-700 dark:text-slate-200">Draw Type &amp; Pass Style</span>
+              <div class="grid grid-cols-2 gap-1.5 p-1 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
+                <button id="play-btn-club" type="button" class="py-2.5 px-2 rounded-lg text-xs font-bold transition-all">Club / League (Single)</button>
+                <button id="play-btn-competitive" type="button" class="py-2.5 px-2 rounded-lg text-xs font-bold transition-all">Competitive (Double)</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD C: Ice History & Shed Load -->
+          <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-5 space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-2.5">
+              <h2 class="text-sm font-extrabold uppercase tracking-wider text-slate-700 dark:text-slate-200 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                3. Scrape History &amp; Shed Load
+              </h2>
+            </div>
+
+            <!-- Draws Since Scrape & Blade Condition -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label for="draws-scrape-select" class="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1.5">Draws Since Last Scrape</label>
+                <select id="draws-scrape-select" class="w-full rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-3 py-2.5 text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-sky-500">
+                  <option value="0">0 — Freshly Scraped</option>
+                  <option value="1" selected>1 Draw Played</option>
+                  <option value="2">2 Draws Played</option>
+                  <option value="3">3 Draws Played</option>
+                  <option value="4">4+ Draws (Heavy Traffic)</option>
+                </select>
+              </div>
+              <div>
+                <label for="blade-select" class="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1.5">Scraper Blade Condition</label>
+                <select id="blade-select" class="w-full rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-3 py-2.5 text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-sky-500">
+                  <option value="sharp" selected>Sharp / Fresh Edge</option>
+                  <option value="mid">Mid-Life</option>
+                  <option value="dull">Dull / Needs Swap</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Sheets in Use + Crowd Load -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 border-t border-slate-100 dark:border-slate-800">
+              <div>
+                <div class="flex items-center justify-between mb-1">
+                  <label for="sheets-in-use-slider" class="text-xs font-bold text-slate-600 dark:text-slate-300">Active Sheets</label>
+                  <span id="sheets-in-use-readout" class="text-xs font-extrabold text-sky-600 dark:text-sky-400">4 active</span>
+                </div>
+                <input id="sheets-in-use-slider" type="range" class="ice-slider" min="1" max="8" step="1" value="4" />
+              </div>
+              <div>
+                <label for="crowd-select" class="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1.5">Shed Crowd Load</label>
+                <select id="crowd-select" class="w-full rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-3 py-2 text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-sky-500">
+                  <option value="light">Light / Practice</option>
+                  <option value="league" selected>Standard League</option>
+                  <option value="bonspiel">Full Bonspiel + Fans</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- RIGHT COLUMN: Live Recommendations Dashboard -->
+        <section class="lg:col-span-7 space-y-5" aria-label="Live Recommendations Dashboard">
+
+          <!-- 1. Top KPI Grid (4 cards: 2x2 on sm+) -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- KPI 1: Dew Point -->
+            <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-4 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Calculated Dew Point</span>
+                <span id="kpi-sheet-tag" class="text-[11px] font-bold text-sky-600 dark:text-sky-400">Base Ice</span>
+              </div>
+              <div class="mt-2 flex items-baseline justify-between gap-2">
+                <div id="kpi-dew-point" class="text-3xl font-extrabold text-slate-900 dark:text-white tabular-nums tracking-tight">24.1°F</div>
+                <div id="kpi-dew-delta" class="text-xs font-bold text-slate-500 dark:text-slate-400 tabular-nums">+0.1°F vs ice</div>
+              </div>
+            </div>
+
+            <!-- KPI 2: Moisture Status + Spectrum Bar -->
+            <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-4 flex flex-col justify-between">
+              <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Moisture Status</div>
+              <div class="mt-2 space-y-2">
+                <span id="kpi-frost-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-extrabold tracking-wide border">MODERATE / IDEAL</span>
+                <div>
+                  <div class="relative h-2.5 rounded-full bg-gradient-to-r from-amber-400 via-emerald-400 to-red-500">
+                    <div id="spectrum-pin" class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-3.5 h-3.5 rounded-full bg-slate-900 dark:bg-white border-2 border-white dark:border-slate-900 shadow transition-all duration-150" style="left: 50%;"></div>
+                  </div>
+                  <div class="flex justify-between text-[10px] font-semibold text-slate-400 mt-1">
+                    <span>Sublimation</span><span>Ideal</span><span>Heavy Frost</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- KPI 3: Apex Head Style & Method -->
+            <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-4 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Apex Head &amp; Method</span>
+                <span id="inventory-clamped-pill" class="hidden text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-100 dark:bg-amber-900/50 text-amber-800 dark:text-amber-200">Club Stock</span>
+              </div>
+              <div class="mt-2">
+                <div id="kpi-apex-style" class="text-2xl font-extrabold text-sky-700 dark:text-sky-400 tracking-tight">APEX 54-Hole</div>
+                <div id="kpi-method" class="mt-0.5 text-xs font-semibold text-slate-500 dark:text-slate-400 leading-snug">Single Pebble (Nip Optional)</div>
+              </div>
+            </div>
+
+            <!-- KPI 4: Mid-Draw Shed Load Forecast -->
+            <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-4 flex flex-col justify-between">
+              <div class="text-xs font-bold uppercase tracking-wider text-slate-400">End 5–6 Shed Forecast</div>
+              <div class="mt-2">
+                <div id="kpi-midgame-ice" class="text-xl font-extrabold text-slate-900 dark:text-white tabular-nums">Ice &rarr; 25.0°F</div>
+                <div id="kpi-midgame-detail" class="mt-0.5 text-xs font-semibold text-slate-500 dark:text-slate-400">
+                  Est. +1.0°F ice rise &bull; +1.2°F dew point creep
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Recommended Pebble Setup Card -->
+          <div class="bg-slate-900 dark:bg-slate-900 text-white rounded-2xl border border-slate-800 shadow-md p-5 sm:p-6 space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
+              <h2 class="text-base font-bold tracking-tight flex items-center gap-2">
+                <svg class="w-5 h-5 text-sky-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                </svg>
+                Recommended Pebble Setup
+              </h2>
+              <div class="flex items-center gap-2">
+                <span id="club-offset-indicator" class="hidden text-[11px] font-bold px-2 py-0.5 rounded-lg bg-amber-500/20 text-amber-300 border border-amber-400/30">
+                  Calibrated
+                </span>
+                <span id="setup-badge" class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-sky-500/20 text-sky-300 border border-sky-400/30">
+                  Club / League
+                </span>
+              </div>
+            </div>
+
+            <!-- Dynamic Single / Double Pass Cards -->
+            <div id="pebble-passes-container"></div>
+
+            <!-- Walking Pace + Nipping Banner -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="rounded-xl bg-slate-800/80 border border-slate-700/80 p-4 flex flex-col justify-between gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Walking Pace</span>
+                  <button id="launch-pace-timer-btn" type="button" class="text-[11px] font-bold px-2 py-0.5 rounded-md bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 border border-sky-400/30 transition-colors">
+                    Open Timer &rarr;
+                  </button>
+                </div>
+                <div id="walking-pace-readout" class="text-sm sm:text-base font-bold text-white">45–55 sec (hack-to-hack)</div>
+              </div>
+
+              <div class="rounded-xl bg-slate-800/80 border border-slate-700/80 p-4 flex flex-col justify-between gap-1.5">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Nipping &amp; Scrape Advice</span>
+                <div id="nip-readout" class="text-sm sm:text-base font-bold text-emerald-300">Nip Optional</div>
+              </div>
+            </div>
+
+            <!-- Speed, Curl & Stone Tuning Summary -->
+            <div class="rounded-xl bg-sky-950/60 border border-sky-500/30 p-4 flex items-start gap-3">
+              <svg class="w-5 h-5 text-sky-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-sky-300">Speed, Curl &amp; Stone Tuning</div>
+                <p id="speed-tuning-summary" class="text-xs sm:text-sm text-slate-200 mt-1 leading-relaxed"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Ice Tech Notes & Warnings Card -->
+          <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-5">
+            <div class="flex items-center justify-between mb-3">
+              <h2 class="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                <svg class="w-5 h-5 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+                Ice Tech Notes &amp; Warnings
+              </h2>
+              <span id="warning-count-badge" class="text-xs font-bold px-2.5 py-0.5 rounded-full">All Clear</span>
+            </div>
+            <div id="warnings-list" class="space-y-2.5"></div>
+          </div>
+
+          <!-- 4. Action Bar: Save to Draw Logbook + Copy Summary -->
+          <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+            <button
+              id="quick-log-draw-btn"
+              type="button"
+              class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-sm transition-all"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+              </svg>
+              Log This Draw
+            </button>
+            <button
+              id="copy-summary-btn"
+              type="button"
+              class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-bold text-sm shadow-sm transition-all"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+              </svg>
+              Copy Summary
+            </button>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 2: ON-ICE TIMERS (WALKING PACE METRONOME & ROCK SPEED STOPWATCH)  -->
+    <!-- ===================================================================== -->
+    <div id="tab-tools" class="tab-panel hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
+
+        <!-- TOOL 1: Walking Pace Split Timer & Metronome -->
+        <section class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-5 sm:p-6 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-3">
+            <div>
+              <h2 class="text-lg font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
+                <svg class="w-5 h-5 text-sky-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+                Walking Pace Split Timer
+              </h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Audible beeps at Near Hog, Center Line, Far Hog &amp; Finish</p>
+            </div>
+            <button id="pace-sound-toggle" type="button" class="px-3 py-1.5 rounded-xl bg-sky-50 dark:bg-sky-950/60 border border-sky-200 dark:border-sky-800 text-sky-700 dark:text-sky-300 text-xs font-bold flex items-center gap-1.5">
+              <span id="pace-sound-label">Audio: ON</span>
+            </button>
+          </div>
+
+          <!-- Target Pace Controls -->
+          <div class="space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Target Hack-to-Hack Duration</span>
+              <button id="sync-rec-pace-btn" type="button" class="text-xs font-bold text-sky-600 dark:text-sky-400 hover:underline">
+                Sync to Recommended (<span id="sync-rec-pace-val">50s</span>)
+              </button>
+            </div>
+            <div class="flex items-center gap-3">
+              <button id="pace-minus-btn" type="button" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 font-extrabold text-lg">−</button>
+              <input id="pace-target-slider" type="range" class="ice-slider flex-1" min="25" max="65" step="1" value="48" />
+              <button id="pace-plus-btn" type="button" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 font-extrabold text-lg">+</button>
+              <span id="pace-target-display" class="min-w-[3.75rem] text-center py-1.5 px-2 rounded-xl bg-slate-900 text-white font-extrabold text-base tabular-nums">48s</span>
+            </div>
+          </div>
+
+          <!-- Visual Curling Sheet Progress Track -->
+          <div class="rounded-2xl bg-slate-900 p-5 text-white space-y-4 border border-slate-800">
+            <div class="flex items-baseline justify-between">
+              <div>
+                <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Elapsed Time</div>
+                <div id="pace-elapsed-display" class="text-5xl font-black tabular-nums tracking-tight text-sky-400">00.0s</div>
+              </div>
+              <div class="text-right">
+                <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Current Zone</div>
+                <div id="pace-zone-display" class="text-lg font-extrabold text-emerald-400">Ready at Hack</div>
+              </div>
+            </div>
+
+            <!-- Sheet Progress Bar with Milestone Markers -->
+            <div class="space-y-2 pt-2">
+              <div class="relative h-5 rounded-full bg-slate-800 overflow-hidden border border-slate-700">
+                <div id="pace-progress-bar" class="h-full bg-gradient-to-r from-sky-500 via-cyan-400 to-emerald-400 transition-all duration-75" style="width: 0%;"></div>
+                <div class="absolute inset-y-0 left-[25%] w-0.5 bg-red-400/70"></div>
+                <div class="absolute inset-y-0 left-[50%] w-0.5 bg-white/60"></div>
+                <div class="absolute inset-y-0 left-[75%] w-0.5 bg-red-400/70"></div>
+              </div>
+              <div class="grid grid-cols-5 text-[10px] sm:text-[11px] font-bold text-slate-400 tabular-nums">
+                <div class="text-left">Hack<br/><span class="text-slate-300">0s</span></div>
+                <div class="text-center text-red-300">Near Hog<br/><span id="split-near-hog">12.0s</span></div>
+                <div class="text-center text-white">Center<br/><span id="split-center">24.0s</span></div>
+                <div class="text-center text-red-300">Far Hog<br/><span id="split-far-hog">36.0s</span></div>
+                <div class="text-right text-emerald-300">Finish<br/><span id="split-finish">48.0s</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Glove-Friendly Start / Stop / Reset Buttons -->
+          <div class="grid grid-cols-3 gap-3">
+            <button id="pace-start-btn" type="button" class="col-span-2 py-4 rounded-2xl bg-sky-600 hover:bg-sky-700 active:scale-[0.99] text-white font-extrabold text-base shadow-sm transition-all">
+              START WALK
+            </button>
+            <button id="pace-reset-btn" type="button" class="py-4 rounded-2xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 font-extrabold text-base transition-all">
+              RESET
+            </button>
+          </div>
+        </section>
+
+        <!-- TOOL 2: Hog-to-Hog Rock Speed Stopwatch -->
+        <section class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-5 sm:p-6 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-3">
+            <div>
+              <h2 class="text-lg font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
+                <svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                Hog-to-Hog Rock Stopwatch
+              </h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Time test rocks and compare live against your target speed</p>
+            </div>
+            <span class="text-xs font-extrabold px-2.5 py-1 rounded-full bg-sky-100 dark:bg-sky-900/60 text-sky-800 dark:text-sky-200 tabular-nums">
+              Target: <span id="sw-target-display">14.20s</span>
+            </span>
+          </div>
+
+          <!-- Big Stopwatch Display -->
+          <div class="rounded-2xl bg-slate-900 p-6 text-center text-white border border-slate-800 space-y-2">
+            <div id="sw-time-display" class="text-6xl font-black tabular-nums tracking-tight text-white">0.00s</div>
+            <div id="sw-delta-display" class="text-sm font-bold text-slate-400">
+              Tap START when stone crosses near hog line
+            </div>
+          </div>
+
+          <!-- Huge Glove-Friendly Start/Stop + Record Controls -->
+          <div class="grid grid-cols-3 gap-3">
+            <button id="sw-toggle-btn" type="button" class="col-span-2 py-5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 active:scale-[0.99] text-white font-black text-lg tracking-wide shadow-sm transition-all">
+              START
+            </button>
+            <button id="sw-reset-btn" type="button" class="py-5 rounded-2xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 font-extrabold text-base transition-all">
+              RESET
+            </button>
+          </div>
+
+          <!-- Recorded Test Throws List & Average -->
+          <div class="rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 p-4 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Test Throws</span>
+              <div class="flex items-center gap-2">
+                <span id="sw-avg-badge" class="text-xs font-extrabold text-sky-700 dark:text-sky-300 tabular-nums">Avg: —</span>
+                <button id="sw-clear-throws-btn" type="button" class="text-xs font-bold text-slate-400 hover:text-red-500">Clear</button>
+              </div>
+            </div>
+            <div id="sw-throws-list" class="flex flex-wrap gap-2 min-h-[2rem] items-center">
+              <span class="text-xs text-slate-400">Stopped throws appear here automatically.</span>
+            </div>
+            <button id="sw-send-to-log-btn" type="button" class="w-full py-2.5 rounded-xl bg-slate-900 dark:bg-sky-600 hover:bg-slate-800 dark:hover:bg-sky-700 text-white text-xs font-bold transition-colors disabled:opacity-40" disabled>
+              Log Average Speed to Draw Logbook
+            </button>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 3: "WHAT WENT WRONG?" ICE TROUBLESHOOTER                          -->
+    <!-- ===================================================================== -->
+    <div id="tab-troubleshooter" class="tab-panel hidden space-y-5">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-5 sm:p-6 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-3">
+          <div>
+            <h2 class="text-lg font-extrabold text-slate-900 dark:text-white">
+              &ldquo;What Went Wrong?&rdquo; Ice Troubleshooter
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+              Select a symptom from the ice — the diagnostic engine cross-references your current shed readings to pinpoint the fix.
+            </p>
+          </div>
+          <div id="ts-live-context" class="text-xs font-bold px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 tabular-nums shrink-0">
+            Using live shed inputs
+          </div>
+        </div>
+
+        <!-- Symptom Selector Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3" id="symptom-grid">
+          <button type="button" data-symptom="dying_house" class="symptom-card text-left p-4 rounded-xl border-2 transition-all">
+            <div class="font-extrabold text-sm text-slate-900 dark:text-white">Rocks Dying in the House</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">Draw weight feels heavy, stones stop short or lose glide past hog line.</div>
+          </button>
+          <button type="button" data-symptom="straight_ice" class="symptom-card text-left p-4 rounded-xl border-2 transition-all">
+            <div class="font-extrabold text-sm text-slate-900 dark:text-white">Ice Running Straight / Low Curl</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">Stones won&rsquo;t finish; struggling to get 3+ feet of curl.</div>
+          </button>
+          <button type="button" data-symptom="excessive_curl" class="symptom-card text-left p-4 rounded-xl border-2 transition-all">
+            <div class="font-extrabold text-sm text-slate-900 dark:text-white">Excessive Curl / Late Hook</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">Stones diving 6+ feet, hard to hold broom on draws.</div>
+          </button>
+          <button type="button" data-symptom="heavy_frost" class="symptom-card text-left p-4 rounded-xl border-2 transition-all">
+            <div class="font-extrabold text-sm text-slate-900 dark:text-white">Heavy Frost by End 4–5</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">White haze building on untouched paths, stones picking or slowing.</div>
+          </button>
+          <button type="button" data-symptom="pebble_breakdown" class="symptom-card text-left p-4 rounded-xl border-2 transition-all">
+            <div class="font-extrabold text-sm text-slate-900 dark:text-white">Pebble Breaking Down Early</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">Pebble feels flat/glassy by End 6; traffic paths losing grip.</div>
+          </button>
+          <button type="button" data-symptom="runs_falls" class="symptom-card text-left p-4 rounded-xl border-2 transition-all">
+            <div class="font-extrabold text-sm text-slate-900 dark:text-white">Runs / Falls / Dished Sheet</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">Stones drifting consistently toward center line or side boards.</div>
+          </button>
+        </div>
+
+        <!-- Diagnosis Output Panel -->
+        <div id="troubleshooter-output" class="rounded-2xl bg-slate-900 text-white p-5 sm:p-6 border border-slate-800 space-y-4">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 4: DRAW LOGBOOK & CSV EXPORT                                      -->
+    <!-- ===================================================================== -->
+    <div id="tab-logbook" class="tab-panel hidden space-y-5">
+      <!-- Log New Draw Form -->
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-5 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 dark:border-slate-800 pb-3">
+          <div>
+            <h2 class="text-lg font-extrabold text-slate-900 dark:text-white">Draw Logbook</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Record shed readings, recommended pebble specs, and post-draw actuals. Export anytime to CSV.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="export-csv-btn" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs sm:text-sm font-bold shadow-sm transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" /></svg>
+              Export CSV
+            </button>
+          </div>
+        </div>
+
+        <!-- Post-Draw Actuals Quick Entry -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-7 gap-3 items-end">
+          <div class="lg:col-span-2">
+            <label for="log-sheet-input" class="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1">Sheet / Draw Label</label>
+            <input id="log-sheet-input" type="text" placeholder="e.g. Sheet 3 - 7pm League" class="w-full rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-3 py-2 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-sky-500" />
+          </div>
+          <div>
+            <label for="log-actual-speed" class="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1">Actual Speed (s)</label>
+            <input id="log-actual-speed" type="number" inputmode="decimal" step="0.01" placeholder="14.35" class="w-full rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-3 py-2 text-sm font-semibold tabular-nums focus:outline-none focus:ring-2 focus:ring-sky-500" />
+          </div>
+          <div>
+            <label for="log-actual-curl" class="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1">Curl (ft)</label>
+            <input id="log-actual-curl" type="number" inputmode="decimal" step="0.5" placeholder="4.5" class="w-full rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-3 py-2 text-sm font-semibold tabular-nums focus:outline-none focus:ring-2 focus:ring-sky-500" />
+          </div>
+          <div>
+            <label for="log-actual-rotation" class="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1">Rotation (Revs)</label>
+            <input id="log-actual-rotation" type="number" inputmode="decimal" step="0.5" min="0.5" max="10" placeholder="3.0" class="w-full rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-3 py-2 text-sm font-semibold tabular-nums focus:outline-none focus:ring-2 focus:ring-sky-500" />
+          </div>
+          <div>
+            <label for="log-actual-turn" class="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1">Turn</label>
+            <select id="log-actual-turn" class="w-full rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-2.5 py-2 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-sky-500">
+              <option value="Both">Both Turns</option>
+              <option value="In (CW)">In-Turn (CW)</option>
+              <option value="Out (CCW)">Out-Turn (CCW)</option>
+            </select>
+          </div>
+          <button id="save-log-entry-btn" type="button" class="w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-sm transition-colors">
+            + Save Entry
+          </button>
+          <div class="sm:col-span-2 lg:col-span-7">
+            <label for="log-notes-input" class="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1">Frost / Stone / Tech Notes</label>
+            <input id="log-notes-input" type="text" placeholder="e.g. Light frost end 7, held well; out-turn finished 6 in harder than in-turn" class="w-full rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-3 py-2 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-sky-500" />
+          </div>
+        </div>
+
+        <!-- Logbook Table -->
+        <div class="overflow-x-auto pt-2">
+          <table class="logbook-table w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-slate-200 dark:border-slate-800 text-[11px] uppercase tracking-wider text-slate-400">
+                <th class="py-2.5 pr-3">Time / Sheet</th>
+                <th class="py-2.5 px-3">Shed (Ice / Air / RH)</th>
+                <th class="py-2.5 px-3">Pebble &amp; Stone Spec</th>
+                <th class="py-2.5 px-3">Speed &amp; Curl @ Rot</th>
+                <th class="py-2.5 px-3">Notes</th>
+                <th class="py-2.5 pl-3 text-right">Action</th>
+              </tr>
+            </thead>
+            <tbody id="logbook-tbody" class="divide-y divide-slate-100 dark:divide-slate-800">
+              <!-- Populated dynamically by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Branded Footer -->
+  <footer class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-4 text-center text-xs text-slate-400 dark:text-slate-500 font-medium">
+    <span class="font-bold text-slate-500 dark:text-slate-400">Ice Buddy</span> by Apex North Mfg &bull; Curling Ice Tech Pebble, Pace &amp; Diagnostics
+  </footer>
+
+  <!-- ======================================================================= -->
+  <!-- CLUB CALIBRATION & INVENTORY MODAL                                      -->
+  <!-- ======================================================================= -->
+  <div id="settings-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-2xl border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden max-h-[90vh] flex flex-col">
+      <!-- Modal Header -->
+      <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <div>
+          <h3 class="text-base font-extrabold text-slate-900 dark:text-white">Ice Buddy — Club Calibration &amp; Apex Inventory</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Tailor Apex North Mfg recommendations to your refrigeration plant, sheets, and owned heads.</p>
+        </div>
+        <button id="close-settings-btn" type="button" class="p-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-5 space-y-6 overflow-y-auto">
+        <!-- 1. Club Offsets -->
+        <div class="space-y-3">
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-sky-600 dark:text-sky-400">1. Permanent Rink Offsets</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 space-y-2">
+              <div class="flex justify-between text-xs font-bold">
+                <span>Water Temp Offset</span>
+                <span id="cal-water-offset-val" class="text-sky-600 dark:text-sky-400 tabular-nums">0°F</span>
+              </div>
+              <input id="cal-water-offset" type="range" class="ice-slider" min="-10" max="10" step="1" value="0" />
+            </div>
+            <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 space-y-2">
+              <div class="flex justify-between text-xs font-bold">
+                <span>Walking Pace Offset</span>
+                <span id="cal-pace-offset-val" class="text-sky-600 dark:text-sky-400 tabular-nums">0 sec</span>
+              </div>
+              <input id="cal-pace-offset" type="range" class="ice-slider" min="-5" max="5" step="1" value="0" />
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Owned Apex Head Inventory -->
+        <div class="space-y-3">
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-sky-600 dark:text-sky-400">2. Owned Apex Head Inventory (#70–#77)</h4>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Uncheck any heads your club doesn&rsquo;t own. The advisor will automatically map to your closest available head.</p>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+            <label class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 cursor-pointer text-xs font-bold">
+              <input type="checkbox" class="inv-drill-cb rounded text-sky-600" value="70" checked /> #70 (X-Coarse)
+            </label>
+            <label class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 cursor-pointer text-xs font-bold">
+              <input type="checkbox" class="inv-drill-cb rounded text-sky-600" value="71" checked /> #71 (Coarse)
+            </label>
+            <label class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 cursor-pointer text-xs font-bold">
+              <input type="checkbox" class="inv-drill-cb rounded text-sky-600" value="72" checked /> #72 (Med-C)
+            </label>
+            <label class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 cursor-pointer text-xs font-bold">
+              <input type="checkbox" class="inv-drill-cb rounded text-sky-600" value="73" checked /> #73 (Heavy-M)
+            </label>
+            <label class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 cursor-pointer text-xs font-bold">
+              <input type="checkbox" class="inv-drill-cb rounded text-sky-600" value="74" checked /> #74 (Med)
+            </label>
+            <label class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 cursor-pointer text-xs font-bold">
+              <input type="checkbox" class="inv-drill-cb rounded text-sky-600" value="75" checked /> #75 (Fine-M)
+            </label>
+            <label class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 cursor-pointer text-xs font-bold">
+              <input type="checkbox" class="inv-drill-cb rounded text-sky-600" value="76" checked /> #76 (Fine)
+            </label>
+            <label class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 cursor-pointer text-xs font-bold">
+              <input type="checkbox" class="inv-drill-cb rounded text-sky-600" value="77" checked /> #77 (X-Fine)
+            </label>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <label class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 cursor-pointer text-xs font-bold">
+              <input type="checkbox" class="inv-hole-cb rounded text-sky-600" value="54-Hole" checked /> APEX 54-Hole
+            </label>
+            <label class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 cursor-pointer text-xs font-bold">
+              <input type="checkbox" class="inv-hole-cb rounded text-sky-600" value="64-Hole" checked /> APEX 64-Hole
+            </label>
+          </div>
+        </div>
+
+        <!-- 3. Sheet-by-Sheet Ice Temp Offsets -->
+        <div class="space-y-3">
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-sky-600 dark:text-sky-400">3. Sheet-by-Sheet Ice Temp Offsets (°F)</h4>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Account for cold outside walls (negative offset) or warmer center sheets (positive offset).</p>
+          <div id="sheet-offsets-editor" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+            <!-- Populated dynamically by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="px-5 py-3.5 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between bg-slate-50 dark:bg-slate-900/80">
+        <button id="reset-settings-btn" type="button" class="text-xs font-bold text-slate-500 hover:text-red-500">Reset Defaults</button>
+        <button id="save-settings-btn" type="button" class="px-5 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-sm font-bold shadow-sm">
+          Apply Calibration
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- INSTALL ON ANDROID MODAL                                                -->
+  <!-- ======================================================================= -->
+  <div id="install-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-md rounded-2xl border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden flex flex-col">
+      <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <div>
+          <h3 class="text-base font-extrabold text-slate-900 dark:text-white">Install Ice Buddy</h3>
+          <p class="text-xs text-sky-600 dark:text-sky-400 font-semibold">By Apex North Mfg</p>
+        </div>
+        <button id="close-install-btn" type="button" class="p-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+      <div class="p-5 space-y-4 text-xs sm:text-sm text-slate-600 dark:text-slate-300 overflow-y-auto">
+        <div class="p-3.5 rounded-xl bg-sky-50 dark:bg-sky-950/50 border border-sky-200 dark:border-sky-800 space-y-1.5">
+          <div class="font-extrabold text-sky-900 dark:text-sky-200">iPhone</div>
+          <ol class="list-decimal list-inside space-y-1">
+            <li>Open your hosted link in <strong>Safari</strong>.</li>
+            <li>Tap the <strong>Share</strong> button (it may be under <strong>&ctdot;</strong>).</li>
+            <li>Tap <strong>&ldquo;Add to Home Screen&rdquo;</strong>, then <strong>Add</strong>.</li>
+          </ol>
+        </div>
+        <div class="p-3.5 rounded-xl bg-sky-50 dark:bg-sky-950/50 border border-sky-200 dark:border-sky-800 space-y-1.5">
+          <div class="font-extrabold text-sky-900 dark:text-sky-200">Android: Direct Home-Screen App (Fastest)</div>
+          <ol class="list-decimal list-inside space-y-1">
+            <li>Open your hosted link in <strong>Chrome on Android</strong>.</li>
+            <li>Tap the browser menu (<strong>⋮</strong>) in the top-right corner.</li>
+            <li>Tap <strong>&ldquo;Install app&rdquo;</strong> or <strong>&ldquo;Add to Home screen&rdquo;</strong>.</li>
+          </ol>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 space-y-1.5">
+          <div class="font-extrabold text-slate-900 dark:text-white">Android: Standalone .APK File</div>
+          <p class="leading-relaxed">
+            Host <code class="px-1.5 py-0.5 rounded bg-slate-200 dark:bg-slate-700 font-bold">index.html</code>, <code class="px-1.5 py-0.5 rounded bg-slate-200 dark:bg-slate-700 font-bold">manifest.json</code>, <code class="px-1.5 py-0.5 rounded bg-slate-200 dark:bg-slate-700 font-bold">sw.js</code>, and <code class="px-1.5 py-0.5 rounded bg-slate-200 dark:bg-slate-700 font-bold">icon.svg</code> on Netlify, then package with <strong>PWABuilder</strong> to download your Android <code>.apk</code>.
+          </p>
+        </div>
+      </div>
+      <div class="px-5 py-3.5 border-t border-slate-200 dark:border-slate-800 flex justify-end bg-slate-50 dark:bg-slate-900/80">
+        <button id="done-install-btn" type="button" class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs sm:text-sm font-bold">Got It</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 transform translate-y-16 opacity-0 pointer-events-none transition-all duration-200 bg-slate-900 dark:bg-sky-600 text-white px-4 py-3 rounded-xl shadow-lg border border-slate-700 dark:border-sky-400 flex items-center gap-2.5 text-sm font-semibold">
+    <svg class="w-5 h-5 text-emerald-400 dark:text-white shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+    </svg>
+    <span id="toast-message">Done!</span>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- APPLICATION LOGIC                                                       -->
+  <!-- ======================================================================= -->
+  <script>
+    (function () {
+      'use strict';
+
+      // =========================================================================
+      // 1. CONSTANTS & DEFAULT STATE
+      // =========================================================================
+      const STORAGE_KEY = 'ice_buddy_apex_north_state_v2';
+
+      const DRILL_LABELS = {
+        70: '#70 (Extra Coarse)',
+        71: '#71 (Coarse)',
+        72: '#72 (Medium-Coarse)',
+        73: '#73 (Heavy-Medium)',
+        74: '#74 (Medium)',
+        75: '#75 (Fine-Medium)',
+        76: '#76 (Fine)',
+        77: '#77 (Extra Fine)',
+      };
+
+      const PRESETS = {
+        ideal_club: {
+          iceTempF: 24.0, airTempF: 42.0, rh: 48, tds: 8,
+          rockSpeed: 14.2, targetCurl: 4.5, playType: 'club',
+          drawsSinceScrape: 1, bladeCond: 'sharp', sheetsInUse: 4, crowdLoad: 'league',
+        },
+        championship: {
+          iceTempF: 23.5, airTempF: 41.0, rh: 44, tds: 4,
+          rockSpeed: 15.2, targetCurl: 5.0, playType: 'competitive',
+          drawsSinceScrape: 0, bladeCond: 'sharp', sheetsInUse: 6, crowdLoad: 'bonspiel',
+        },
+        warm_humid: {
+          iceTempF: 26.2, airTempF: 50.0, rh: 68, tds: 140,
+          rockSpeed: 13.6, targetCurl: 4.0, playType: 'club',
+          drawsSinceScrape: 2, bladeCond: 'mid', sheetsInUse: 6, crowdLoad: 'bonspiel',
+        },
+        cold_dry: {
+          iceTempF: 21.5, airTempF: 36.0, rh: 28, tds: 6,
+          rockSpeed: 14.5, targetCurl: 4.5, playType: 'club',
+          drawsSinceScrape: 1, bladeCond: 'sharp', sheetsInUse: 2, crowdLoad: 'light',
+        },
+      };
+
+      function getDefaultStoneDate() {
+        const d = new Date();
+        d.setDate(d.getDate() - 21);
+        return d.toISOString().slice(0, 10);
+      }
+
+      const DEFAULT_CALIBRATION = {
+        waterOffsetF: 0,
+        paceOffsetSec: 0,
+        ownedDrills: [70, 71, 72, 73, 74, 75, 76, 77],
+        ownedHoles: ['54-Hole', '64-Hole'],
+        sheetOffsets: [
+          { id: 'base', label: 'Base', offsetF: 0.0 },
+          { id: 's1', label: 'Sheet 1', offsetF: -0.8 },
+          { id: 's2', label: 'Sheet 2', offsetF: -0.2 },
+          { id: 's3', label: 'Sheet 3', offsetF: 0.2 },
+          { id: 's4', label: 'Sheet 4', offsetF: 0.3 },
+          { id: 's5', label: 'Sheet 5', offsetF: -0.1 },
+          { id: 's6', label: 'Sheet 6', offsetF: -0.7 },
+        ],
+      };
+
+      const DEFAULT_LOGBOOK = [
+        {
+          id: 'seed-1',
+          timestamp: 'Yesterday 18:45',
+          sheetLabel: "Sheet 3 - Men's League",
+          iceTempF: 24.0,
+          airTempF: 42.0,
+          rh: 48,
+          pebbleSpec: 'APEX 54-Hole #76 @ 120°F',
+          stoneSpec: '100g Hand (21d)',
+          targetSpeed: 14.2,
+          actualSpeed: 14.32,
+          actualCurl: 4.5,
+          actualRotation: 3.0,
+          actualTurn: 'Both',
+          notes: 'Clean glide all 8 ends; minimal frost.',
+        },
+        {
+          id: 'seed-2',
+          timestamp: '2 Days Ago 09:15',
+          sheetLabel: 'Sheet 1 - Bonspiel Draw 1',
+          iceTempF: 23.2,
+          airTempF: 41.0,
+          rh: 44,
+          pebbleSpec: 'APEX 64-Hole #77/#76 @ 100°F/126°F',
+          stoneSpec: '80g Rotary (6d)',
+          targetSpeed: 15.1,
+          actualSpeed: 15.05,
+          actualCurl: 5.5,
+          actualRotation: 2.5,
+          actualTurn: 'Out (CCW)',
+          notes: 'Very keen; nipped light and held pace through End 8.',
+        },
+      ];
+
+      const state = {
+        unit: 'F',
+        darkMode: false,
+        activeTab: 'calculator',
+        activeSheetId: 'base',
+        iceTempF: 24.0,
+        airTempF: 42.0,
+        rh: 48,
+        tds: 8,
+        rockSpeed: 14.2,
+        targetCurl: 4.5,
+        stoneDate: getDefaultStoneDate(),
+        stoneMethod: 'hand',
+        stoneGrit: 100,
+        playType: 'club',
+        drawsSinceScrape: 1,
+        bladeCond: 'sharp',
+        sheetsInUse: 4,
+        crowdLoad: 'league',
+        selectedSymptom: 'dying_house',
+        calibration: JSON.parse(JSON.stringify(DEFAULT_CALIBRATION)),
+        logbook: JSON.parse(JSON.stringify(DEFAULT_LOGBOOK)),
+      };
+
+      let lastRec = null;
+
+      // =========================================================================
+      // 2. CONVERSION & FORMATTING HELPERS
+      // =========================================================================
+      const fToC = (f) => (f - 32.0) * 5.0 / 9.0;
+      const cToF = (c) => (c * 9.0 / 5.0) + 32.0;
+      const clamp = (val, min, max) => Math.max(min, Math.min(max, val));
+
+      function formatTemp(tempF, unit = state.unit) {
+        return unit === 'C' ? `${fToC(tempF).toFixed(1)}°C` : `${tempF.toFixed(1)}°F`;
+      }
+
+      function formatDeltaTemp(deltaF, unit = state.unit) {
+        const val = unit === 'C' ? deltaF * (5.0 / 9.0) : deltaF;
+        const sign = val >= 0 ? '+' : '';
+        return `${sign}${val.toFixed(1)}°${unit}`;
+      }
+
+      function calcDewPointF(airTempF, rhPercent) {
+        const airC = fToC(airTempF);
+        const rh = clamp(rhPercent, 1.0, 100.0);
+        const a = 17.625;
+        const b = 243.04;
+        const gamma = Math.log(rh / 100.0) + (a * airC) / (b + airC);
+        const dpC = (b * gamma) / (a - gamma);
+        return cToF(dpC);
+      }
+
+      function getWaterCategory(tds) {
+        if (tds <= 20) return { key: 'purified', label: 'RO / DI Purified', cls: 'text-emerald-600 dark:text-emerald-400' };
+        if (tds <= 80) return { key: 'filtered', label: 'Filtered / Low Mineral', cls: 'text-sky-600 dark:text-sky-400' };
+        return { key: 'tap', label: 'Tap / High Mineral', cls: 'text-amber-600 dark:text-amber-400' };
+      }
+
+      function getSpeedTier(speed) {
+        if (speed < 13.5) {
+          return { label: 'Slow / Heavy', cls: 'bg-amber-100 dark:bg-amber-900/50 text-amber-800 dark:text-amber-200 border-amber-300 dark:border-amber-700' };
+        }
+        if (speed <= 14.4) {
+          return { label: 'Standard Club', cls: 'bg-sky-100 dark:bg-sky-900/50 text-sky-800 dark:text-sky-200 border-sky-300 dark:border-sky-700' };
+        }
+        if (speed <= 15.1) {
+          return { label: 'Fast / Keen', cls: 'bg-indigo-100 dark:bg-indigo-900/50 text-indigo-800 dark:text-indigo-200 border-indigo-300 dark:border-indigo-700' };
+        }
+        return { label: 'Championship Keen', cls: 'bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-200 border-emerald-300 dark:border-emerald-700' };
+      }
+
+      function evaluateStoneProfile() {
+        const now = new Date();
+        const texDate = state.stoneDate ? new Date(state.stoneDate + 'T12:00:00') : now;
+        const diffMs = Math.max(0, now - texDate);
+        const daysAgo = Math.round(diffMs / (1000 * 60 * 60 * 24));
+        const grit = Number(state.stoneGrit) || 100;
+        const method = state.stoneMethod || 'hand';
+
+        let bite = 50;
+        if (grit <= 60) bite += 32;
+        else if (grit <= 80) bite += 20;
+        else if (grit <= 100) bite += 6;
+        else if (grit <= 120) bite -= 10;
+        else bite -= 22;
+
+        if (method === 'machine' || method === 'diamond') bite += 10;
+        else if (method === 'touchup') bite -= 8;
+
+        if (daysAgo <= 7) bite += 18;
+        else if (daysAgo <= 21) bite += 5;
+        else if (daysAgo <= 45) bite -= 10;
+        else bite -= 24;
+
+        let tier = 'mid';
+        let label = 'Mid-Season';
+        let badgeCls = 'bg-sky-100 dark:bg-sky-900/50 text-sky-800 dark:text-sky-200 border-sky-200 dark:border-sky-700';
+
+        if (bite >= 68) {
+          tier = 'fresh';
+          label = 'Sharp / High Bite';
+          badgeCls = 'bg-amber-100 dark:bg-amber-900/50 text-amber-800 dark:text-amber-200 border-amber-300 dark:border-amber-700';
+        } else if (bite <= 36) {
+          tier = 'polished';
+          label = 'Worn / Polished';
+          badgeCls = 'bg-indigo-100 dark:bg-indigo-900/50 text-indigo-800 dark:text-indigo-200 border-indigo-300 dark:border-indigo-700';
+        }
+
+        const shortSpec = `${grit}g ${method === 'hand' ? 'Hand' : method === 'machine' ? 'Rotary' : method === 'diamond' ? 'Diamond' : 'Touch-Up'} (${daysAgo}d)`;
+        return { daysAgo, grit, method, bite, tier, label, badgeCls, shortSpec };
+      }
+
+      function getActiveSheet() {
+        return state.calibration.sheetOffsets.find((sh) => sh.id === state.activeSheetId) || state.calibration.sheetOffsets[0];
+      }
+
+      function mapToOwnedDrill(desiredDrill) {
+        const owned = (state.calibration.ownedDrills || []).slice().sort((a, b) => a - b);
+        if (!owned.length) return { drill: clamp(desiredDrill, 70, 77), clamped: false };
+        if (owned.includes(desiredDrill)) return { drill: desiredDrill, clamped: false };
+        let closest = owned[0];
+        let bestDist = Math.abs(desiredDrill - closest);
+        for (const d of owned) {
+          const dist = Math.abs(desiredDrill - d);
+          if (dist < bestDist) {
+            bestDist = dist;
+            closest = d;
+          }
+        }
+        return { drill: closest, clamped: true };
+      }
+
+      function mapToOwnedHole(desiredHole) {
+        const owned = state.calibration.ownedHoles || ['54-Hole', '64-Hole'];
+        if (!owned.length || owned.includes(desiredHole)) return { hole: desiredHole, clamped: false };
+        return { hole: owned[0], clamped: true };
+      }
+
+      // =========================================================================
+      // 3. PERSISTENCE (localStorage)
+      // =========================================================================
+      function savePersistentState() {
+        try {
+          const payload = {
+            unit: state.unit,
+            darkMode: state.darkMode,
+            stoneDate: state.stoneDate,
+            stoneMethod: state.stoneMethod,
+            stoneGrit: state.stoneGrit,
+            calibration: state.calibration,
+            logbook: state.logbook,
+          };
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+        } catch (err) {
+          // Ignore storage quota or private mode errors
+        }
+      }
+
+      function loadPersistentState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return;
+          const saved = JSON.parse(raw);
+          if (saved.unit === 'F' || saved.unit === 'C') state.unit = saved.unit;
+          if (typeof saved.darkMode === 'boolean') state.darkMode = saved.darkMode;
+          if (saved.stoneDate) state.stoneDate = saved.stoneDate;
+          if (saved.stoneMethod) state.stoneMethod = saved.stoneMethod;
+          if (saved.stoneGrit) state.stoneGrit = Number(saved.stoneGrit);
+          if (saved.calibration) {
+            state.calibration = {
+              ...JSON.parse(JSON.stringify(DEFAULT_CALIBRATION)),
+              ...saved.calibration,
+            };
+          }
+          if (Array.isArray(saved.logbook)) state.logbook = saved.logbook;
+        } catch (err) {
+          // Fallback to defaults if corrupted
+        }
+        applyDarkModeClass();
+      }
+
+      function applyDarkModeClass() {
+        document.documentElement.classList.toggle('dark', state.darkMode);
+      }
+
+      // =========================================================================
+      // 4. CORE ICE-SCIENCE RECOMMENDATION ENGINE
+      // =========================================================================
+      function computeRecommendations() {
+        const sheet = getActiveSheet();
+        const effIceTempF = state.iceTempF + (sheet ? sheet.offsetF : 0);
+        const dewPointF = calcDewPointF(state.airTempF, state.rh);
+        const dpDiff = dewPointF - effIceTempF;
+        const waterCat = getWaterCategory(state.tds);
+        const stoneProfile = evaluateStoneProfile();
+        const warnings = [];
+        const tuningNotes = [];
+
+        let frostStatus = 'MODERATE / IDEAL';
+        let frostCls = 'bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-200 border-emerald-300 dark:border-emerald-700';
+        if (dpDiff >= 6.0) {
+          frostStatus = 'HIGH FROST RISK';
+          frostCls = 'bg-red-100 dark:bg-red-900/50 text-red-800 dark:text-red-200 border-red-300 dark:border-red-700';
+          warnings.push({
+            level: 'danger',
+            text: `Dew point (${formatTemp(dewPointF)}) is ${formatDeltaTemp(dpDiff)} above ice temp. Run dehumidifiers hard, expect frost buildup, and nip before play.`,
+          });
+        } else if (dpDiff >= 2.0) {
+          frostStatus = 'MODERATE / IDEAL';
+          frostCls = 'bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-200 border-emerald-300 dark:border-emerald-700';
+        } else if (dpDiff >= -2.0) {
+          frostStatus = 'LOW FROST / DRY';
+          frostCls = 'bg-sky-100 dark:bg-sky-900/50 text-sky-800 dark:text-sky-200 border-sky-300 dark:border-sky-700';
+        } else {
+          frostStatus = 'SUBLIMATION RISK';
+          frostCls = 'bg-amber-100 dark:bg-amber-900/50 text-amber-800 dark:text-amber-200 border-amber-300 dark:border-amber-700';
+          warnings.push({
+            level: 'warn',
+            text: `Dew point is ${formatDeltaTemp(dpDiff)} below ice temp. Pebble may sublimate and lose height quickly—avoid overly fine heads.`,
+          });
+        }
+
+        const pinPct = clamp(((dpDiff + 6.0) / 16.0) * 100, 4, 96);
+
+        if (effIceTempF > 25.5) {
+          warnings.push({
+            level: 'warn',
+            text: `Warm ice (${formatTemp(effIceTempF)}). Cooler pebble water is recommended so droplets freeze tall instead of flattening out.`,
+          });
+        } else if (effIceTempF < 22.0) {
+          warnings.push({
+            level: 'info',
+            text: `Cold ice (${formatTemp(effIceTempF)}). Raising water temp helps pebbles bond cleanly without freezing brittle.`,
+          });
+        }
+
+        if (state.airTempF > 46.0) {
+          warnings.push({
+            level: 'warn',
+            text: `High air temp (${formatTemp(state.airTempF)}). Expect ice surface to climb 1–2°F once curlers step out.`,
+          });
+        }
+
+        if (state.drawsSinceScrape >= 3) {
+          warnings.push({
+            level: 'warn',
+            text: `${state.drawsSinceScrape}+ draws since last scrape. Traffic paths are likely worn down—schedule a full scrape before the next draw.`,
+          });
+        }
+
+        if (state.bladeCond === 'dull') {
+          warnings.push({
+            level: 'danger',
+            text: 'Dull scraper blade selected. Swap or flip the blade before scraping to avoid chatter marks and uneven runs.',
+          });
+        }
+
+        const crowdFactor = state.crowdLoad === 'bonspiel' ? 1.4 : state.crowdLoad === 'league' ? 0.9 : 0.45;
+        const estIceRiseF = Number((0.25 + (state.sheetsInUse * 0.11 * crowdFactor)).toFixed(1));
+        const estDpCreepF = Number((0.35 + (state.sheetsInUse * 0.14 * crowdFactor)).toFixed(1));
+        const midGameIceF = effIceTempF + estIceRiseF;
+        if (midGameIceF > 25.8 && state.crowdLoad === 'bonspiel') {
+          warnings.push({
+            level: 'warn',
+            text: `Heavy bonspiel load (${state.sheetsInUse} sheets) will push ice toward ${formatTemp(midGameIceF)} by End 5–6. Pre-cool plant 0.5–1.0°F ahead of draw.`,
+          });
+        }
+
+        let baseWaterF = 95.0;
+        let topWaterF = 120.0;
+        if (effIceTempF < 22.5) {
+          baseWaterF = 105.0;
+          topWaterF = 128.0;
+        } else if (effIceTempF <= 24.5) {
+          baseWaterF = 95.0;
+          topWaterF = 120.0;
+        } else if (effIceTempF <= 25.5) {
+          baseWaterF = 90.0;
+          topWaterF = 112.0;
+        } else {
+          baseWaterF = 85.0;
+          topWaterF = 105.0;
+        }
+
+        if (dpDiff >= 6.0) topWaterF -= 5.0;
+
+        let desiredBaseDrill = 76;
+        let desiredTopDrill = 75;
+        let desiredSingleDrill = 76;
+        let desiredHole = state.playType === 'competitive' ? '64-Hole' : '54-Hole';
+
+        if (waterCat.key === 'tap') {
+          desiredBaseDrill = 74;
+          desiredTopDrill = 73;
+          desiredSingleDrill = 73;
+          warnings.push({
+            level: 'info',
+            text: `High mineral water (${state.tds} ppm TDS). Stepping to coarser Apex heads so pebble holds up through 8 ends.`,
+          });
+        } else if (waterCat.key === 'filtered') {
+          desiredBaseDrill = effIceTempF > 25.5 || dpDiff >= 6.0 ? 74 : 75;
+          desiredTopDrill = effIceTempF > 25.5 || dpDiff >= 6.0 ? 73 : 74;
+          desiredSingleDrill = effIceTempF > 25.5 || dpDiff >= 6.0 ? 74 : 75;
+        } else {
+          if (effIceTempF > 25.5 || dpDiff >= 6.0) {
+            desiredBaseDrill = 75;
+            desiredTopDrill = 74;
+            desiredSingleDrill = 74;
+          } else if (effIceTempF < 23.0 && dpDiff < 2.0) {
+            desiredBaseDrill = 76;
+            desiredTopDrill = 75;
+            desiredSingleDrill = 76;
+          } else {
+            desiredBaseDrill = state.playType === 'competitive' ? 77 : 76;
+            desiredTopDrill = state.playType === 'competitive' ? 76 : 75;
+            desiredSingleDrill = 76;
+          }
+        }
+
+        let waterDeltaF = 0;
+        let drillShift = 0;
+        let paceShiftSec = 0;
+        let nipAdvice = state.playType === 'competitive' ? 'Standard Full Nip' : 'Nip Optional';
+
+        if (state.rockSpeed >= 15.2) {
+          waterDeltaF += 6;
+          drillShift += 1;
+          paceShiftSec -= 4;
+          desiredHole = '64-Hole';
+          nipAdvice = 'Crisp Flat Nip (Check Blade)';
+          tuningNotes.push(`Keen ${state.rockSpeed.toFixed(1)}s target: hotter water (+6°F), finer pebble, faster walk, and 64-Hole density.`);
+          if (state.playType === 'club') {
+            warnings.push({
+              level: 'info',
+              text: `Targeting ${state.rockSpeed.toFixed(1)}s on a single club pass is tough. Switch to a Competitive Double Pebble + Nip for championship speed.`,
+            });
+          }
+          if (effIceTempF > 25.5 || dpDiff >= 6.0) {
+            warnings.push({
+              level: 'warn',
+              text: `Speed conflict: ${state.rockSpeed.toFixed(1)}s keen ice fights warm/frosty conditions. Lower ice temp or dehumidify first.`,
+            });
+          }
+        } else if (state.rockSpeed >= 14.6) {
+          waterDeltaF += 3;
+          paceShiftSec -= 2;
+          if (state.rockSpeed >= 15.0) desiredHole = '64-Hole';
+          nipAdvice = 'Light-to-Standard Nip';
+          tuningNotes.push(`Fast ${state.rockSpeed.toFixed(1)}s target: +3°F water and slightly brisker pace for tighter pebble tops.`);
+        } else if (state.rockSpeed <= 13.4) {
+          waterDeltaF -= 5;
+          drillShift -= 1;
+          paceShiftSec += 4;
+          nipAdvice = 'Skip Nip (Leave Pebble Tall)';
+          tuningNotes.push(`Heavy ${state.rockSpeed.toFixed(1)}s target: cooler water (-5°F), coarser head, and slower walk for taller droplets.`);
+        } else {
+          tuningNotes.push(`Standard ${state.rockSpeed.toFixed(1)}s club speed: balanced water temp and classic pebble profile.`);
+        }
+
+        if (state.targetCurl >= 5.5) {
+          waterDeltaF -= 2;
+          nipAdvice = state.rockSpeed >= 14.8 ? 'Very Light Nip (Preserve Curl)' : 'Skip Nip or Feather-Light Nip';
+          tuningNotes.push(`High ${state.targetCurl.toFixed(1)} ft curl target: slightly cooler water (-2°F) and lighter nip to keep sharper pebble shoulders.`);
+        } else if (state.targetCurl <= 3.0) {
+          waterDeltaF += 2;
+          nipAdvice = 'Firm Nip (Flatten Tops)';
+          tuningNotes.push(`Straight ${state.targetCurl.toFixed(1)} ft curl target: warmer water (+2°F) and firmer nip to broaden contact patch.`);
+        }
+
+        if (stoneProfile.tier === 'fresh') {
+          waterDeltaF += 2;
+          tuningNotes.push(`Fresh/coarse stones (${stoneProfile.shortSpec}) create extra bite—added +2°F water and recommend a clean nip so rocks don't over-curl or die.`);
+          if (state.targetCurl >= 5.5) {
+            warnings.push({
+              level: 'info',
+              text: `Freshly textured ${stoneProfile.grit}-grit stones + ${state.targetCurl.toFixed(1)} ft curl target may hook excessively by End 4.`,
+            });
+          }
+        } else if (stoneProfile.tier === 'polished') {
+          waterDeltaF -= 2;
+          tuningNotes.push(`Worn/polished stones (${stoneProfile.shortSpec}) slide straighter—dropped water -2°F and ease up on nipping to help stones finish.`);
+          if (stoneProfile.daysAgo > 60) {
+            warnings.push({
+              level: 'info',
+              text: `Stones were last textured ${stoneProfile.daysAgo} days ago. Consider a light 100-grit scratch touch-up if curl is dropping.`,
+            });
+          }
+        }
+
+        if (state.drawsSinceScrape >= 2 && state.playType === 'club') {
+          paceShiftSec += 2;
+          tuningNotes.push(`Draw #${state.drawsSinceScrape + 1} since scrape: slowed walk +2s to rebuild worn traffic paths.`);
+        }
+
+        const calWater = Number(state.calibration.waterOffsetF) || 0;
+        const calPace = Number(state.calibration.paceOffsetSec) || 0;
+
+        const finalBaseWaterF = clamp(baseWaterF + waterDeltaF + calWater, 75, 145);
+        const finalTopWaterF = clamp(topWaterF + waterDeltaF + calWater, 85, 155);
+
+        const baseDrillRaw = clamp(desiredBaseDrill + drillShift, 70, 77);
+        const topDrillRaw = clamp(desiredTopDrill + drillShift, 70, 77);
+        const singleDrillRaw = clamp(desiredSingleDrill + drillShift, 70, 77);
+
+        const mappedBase = mapToOwnedDrill(baseDrillRaw);
+        const mappedTop = mapToOwnedDrill(topDrillRaw);
+        const mappedSingle = mapToOwnedDrill(singleDrillRaw);
+        const mappedHole = mapToOwnedHole(desiredHole);
+        const inventoryClamped = mappedBase.clamped || mappedTop.clamped || mappedSingle.clamped || mappedHole.clamped;
+
+        const basePaceMid = clamp(42 + paceShiftSec + calPace, 28, 60);
+        const topPaceMid = clamp(37 + paceShiftSec + calPace, 26, 56);
+        const singlePaceMid = clamp(48 + paceShiftSec + calPace, 30, 62);
+
+        const paceText = state.playType === 'competitive'
+          ? `Base: ${basePaceMid - 2}–${basePaceMid + 2}s | Top: ${topPaceMid - 2}–${topPaceMid + 2}s`
+          : `${singlePaceMid - 3}–${singlePaceMid + 3} sec (hack-to-hack)`;
+
+        const recommendedTimerSec = state.playType === 'competitive' ? topPaceMid : singlePaceMid;
+
+        return {
+          sheet,
+          effIceTempF,
+          dewPointF,
+          dpDiff,
+          pinPct,
+          frostStatus,
+          frostCls,
+          waterCat,
+          stoneProfile,
+          midGameIceF,
+          estIceRiseF,
+          estDpCreepF,
+          holeCount: mappedHole.hole,
+          inventoryClamped,
+          baseDrill: mappedBase.drill,
+          topDrill: mappedTop.drill,
+          singleDrill: mappedSingle.drill,
+          baseWaterF: finalBaseWaterF,
+          topWaterF: finalTopWaterF,
+          paceText,
+          recommendedTimerSec,
+          nipAdvice,
+          passesLabel: state.playType === 'competitive' ? 'Double Pebble (Base + Top) + Nip' : `Single Pebble (${nipAdvice})`,
+          tuningSummary: tuningNotes.join(' '),
+          warnings,
+          hasClubCalibration: calWater !== 0 || calPace !== 0,
+        };
+      }
+
+      // =========================================================================
+      // 5. DOM REFERENCES & RENDERING
+      // =========================================================================
+      const els = {
+        unitBtnF: document.getElementById('unit-btn-F'),
+        unitBtnC: document.getElementById('unit-btn-C'),
+        themeToggleBtn: document.getElementById('theme-toggle-btn'),
+        openSettingsBtn: document.getElementById('open-settings-btn'),
+        logbookCountPill: document.getElementById('logbook-count-pill'),
+        sheetSelectorBar: document.getElementById('sheet-selector-bar'),
+        activeSheetOffsetPill: document.getElementById('active-sheet-offset-pill'),
+        effectiveIceSub: document.getElementById('effective-ice-sub'),
+        iceSlider: document.getElementById('ice-temp-slider'),
+        iceReadout: document.getElementById('ice-temp-readout'),
+        iceMinLabel: document.getElementById('ice-min-label'),
+        iceSweetLabel: document.getElementById('ice-sweet-label'),
+        iceMaxLabel: document.getElementById('ice-max-label'),
+        airSlider: document.getElementById('air-temp-slider'),
+        airReadout: document.getElementById('air-temp-readout'),
+        airMinLabel: document.getElementById('air-min-label'),
+        airSweetLabel: document.getElementById('air-sweet-label'),
+        airMaxLabel: document.getElementById('air-max-label'),
+        rhSlider: document.getElementById('rh-slider'),
+        rhReadout: document.getElementById('rh-readout'),
+        tdsSlider: document.getElementById('tds-slider'),
+        tdsReadout: document.getElementById('tds-readout'),
+        tdsTierLabel: document.getElementById('tds-tier-label'),
+        speedSlider: document.getElementById('speed-slider'),
+        speedReadout: document.getElementById('speed-readout'),
+        speedTierBadge: document.getElementById('speed-tier-badge'),
+        curlSlider: document.getElementById('curl-slider'),
+        curlReadout: document.getElementById('curl-readout'),
+        stoneStatusBadge: document.getElementById('stone-status-badge'),
+        stoneDateInput: document.getElementById('stone-date-input'),
+        stoneMethodSelect: document.getElementById('stone-method-select'),
+        stoneGritSelect: document.getElementById('stone-grit-select'),
+        playBtnClub: document.getElementById('play-btn-club'),
+        playBtnCompetitive: document.getElementById('play-btn-competitive'),
+        drawsScrapeSelect: document.getElementById('draws-scrape-select'),
+        bladeSelect: document.getElementById('blade-select'),
+        sheetsInUseSlider: document.getElementById('sheets-in-use-slider'),
+        sheetsInUseReadout: document.getElementById('sheets-in-use-readout'),
+        crowdSelect: document.getElementById('crowd-select'),
+        kpiSheetTag: document.getElementById('kpi-sheet-tag'),
+        kpiDewPoint: document.getElementById('kpi-dew-point'),
+        kpiDewDelta: document.getElementById('kpi-dew-delta'),
+        kpiFrostBadge: document.getElementById('kpi-frost-badge'),
+        spectrumPin: document.getElementById('spectrum-pin'),
+        inventoryClampedPill: document.getElementById('inventory-clamped-pill'),
+        kpiApexStyle: document.getElementById('kpi-apex-style'),
+        kpiMethod: document.getElementById('kpi-method'),
+        kpiMidgameIce: document.getElementById('kpi-midgame-ice'),
+        kpiMidgameDetail: document.getElementById('kpi-midgame-detail'),
+        clubOffsetIndicator: document.getElementById('club-offset-indicator'),
+        setupBadge: document.getElementById('setup-badge'),
+        pebblePassesContainer: document.getElementById('pebble-passes-container'),
+        walkingPaceReadout: document.getElementById('walking-pace-readout'),
+        nipReadout: document.getElementById('nip-readout'),
+        speedTuningSummary: document.getElementById('speed-tuning-summary'),
+        warningCountBadge: document.getElementById('warning-count-badge'),
+        warningsList: document.getElementById('warnings-list'),
+        syncRecPaceVal: document.getElementById('sync-rec-pace-val'),
+        swTargetDisplay: document.getElementById('sw-target-display'),
+        tsLiveContext: document.getElementById('ts-live-context'),
+        troubleshooterOutput: document.getElementById('troubleshooter-output'),
+        logbookTbody: document.getElementById('logbook-tbody'),
+      };
+
+      function syncSlidersToUnit() {
+        if (state.unit === 'C') {
+          els.iceSlider.min = '-9.5';
+          els.iceSlider.max = '-1.0';
+          els.iceSlider.step = '0.1';
+          els.iceSlider.value = fToC(state.iceTempF).toFixed(1);
+          els.iceMinLabel.textContent = '-9.5°C';
+          els.iceSweetLabel.textContent = 'Sweet Spot: -5.0 to -3.9°C';
+          els.iceMaxLabel.textContent = '-1.0°C';
+
+          els.airSlider.min = '-1.0';
+          els.airSlider.max = '18.5';
+          els.airSlider.step = '0.5';
+          els.airSlider.value = fToC(state.airTempF).toFixed(1);
+          els.airMinLabel.textContent = '-1.0°C';
+          els.airSweetLabel.textContent = 'Target: 4.5–7.5°C';
+          els.airMaxLabel.textContent = '18.5°C';
+        } else {
+          els.iceSlider.min = '15.0';
+          els.iceSlider.max = '30.0';
+          els.iceSlider.step = '0.1';
+          els.iceSlider.value = state.iceTempF.toFixed(1);
+          els.iceMinLabel.textContent = '15.0°F';
+          els.iceSweetLabel.textContent = 'Sweet Spot: 23–25°F';
+          els.iceMaxLabel.textContent = '30.0°F';
+
+          els.airSlider.min = '30.0';
+          els.airSlider.max = '65.0';
+          els.airSlider.step = '0.5';
+          els.airSlider.value = state.airTempF.toFixed(1);
+          els.airMinLabel.textContent = '30.0°F';
+          els.airSweetLabel.textContent = 'Target: 40–45°F';
+          els.airMaxLabel.textContent = '65.0°F';
+        }
+
+        els.rhSlider.value = state.rh;
+        els.tdsSlider.value = state.tds;
+        els.speedSlider.value = state.rockSpeed.toFixed(1);
+        els.curlSlider.value = state.targetCurl.toFixed(1);
+        els.stoneDateInput.value = state.stoneDate;
+        els.stoneMethodSelect.value = state.stoneMethod;
+        els.stoneGritSelect.value = String(state.stoneGrit);
+        els.drawsScrapeSelect.value = String(state.drawsSinceScrape);
+        els.bladeSelect.value = state.bladeCond;
+        els.sheetsInUseSlider.value = state.sheetsInUse;
+        els.crowdSelect.value = state.crowdLoad;
+      }
+
+      function renderSheetSelector() {
+        els.sheetSelectorBar.innerHTML = state.calibration.sheetOffsets.map((sh) => {
+          const active = sh.id === state.activeSheetId;
+          const offStr = sh.offsetF === 0 ? '' : ` (${sh.offsetF > 0 ? '+' : ''}${sh.offsetF.toFixed(1)}°)`;
+          const cls = active
+            ? 'bg-sky-600 text-white border-sky-600 shadow-sm'
+            : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-sky-50 dark:hover:bg-slate-700';
+          return `<button type="button" data-sheet-id="${sh.id}" class="sheet-pill shrink-0 px-2.5 py-1.5 text-xs font-bold rounded-lg border transition-colors ${cls}">${sh.label}${offStr}</button>`;
+        }).join('');
+      }
+
+      function render() {
+        const rec = computeRecommendations();
+        lastRec = rec;
+
+        const activeBtn = 'bg-white dark:bg-slate-700 text-sky-700 dark:text-sky-300 shadow-sm';
+        const inactiveBtn = 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200';
+        els.unitBtnF.className = `px-3 py-1.5 text-xs sm:text-sm font-bold rounded-lg transition-all ${state.unit === 'F' ? activeBtn : inactiveBtn}`;
+        els.unitBtnC.className = `px-3 py-1.5 text-xs sm:text-sm font-bold rounded-lg transition-all ${state.unit === 'C' ? activeBtn : inactiveBtn}`;
+
+        els.playBtnClub.className = `py-2.5 px-2 rounded-lg text-xs font-bold transition-all ${state.playType === 'club' ? activeBtn : inactiveBtn}`;
+        els.playBtnCompetitive.className = `py-2.5 px-2 rounded-lg text-xs font-bold transition-all ${state.playType === 'competitive' ? activeBtn : inactiveBtn}`;
+
+        renderSheetSelector();
+        if (rec.sheet && rec.sheet.offsetF !== 0) {
+          els.activeSheetOffsetPill.textContent = `${rec.sheet.label} (${formatDeltaTemp(rec.sheet.offsetF)})`;
+          els.effectiveIceSub.textContent = `Effective sheet ice: ${formatTemp(rec.effIceTempF)}`;
+          els.effectiveIceSub.classList.remove('hidden');
+          els.kpiSheetTag.textContent = rec.sheet.label;
+        } else {
+          els.activeSheetOffsetPill.textContent = 'Base Plant';
+          els.effectiveIceSub.classList.add('hidden');
+          els.kpiSheetTag.textContent = 'Base Ice';
+        }
+
+        els.iceReadout.textContent = formatTemp(state.iceTempF);
+        els.airReadout.textContent = formatTemp(state.airTempF);
+        els.rhReadout.textContent = `${state.rh}%`;
+        els.tdsReadout.textContent = `${state.tds} ppm`;
+        els.tdsTierLabel.textContent = rec.waterCat.label;
+        els.tdsTierLabel.className = `block text-[11px] font-bold ${rec.waterCat.cls}`;
+        els.speedReadout.textContent = `${state.rockSpeed.toFixed(1)}s`;
+        const speedTier = getSpeedTier(state.rockSpeed);
+        els.speedTierBadge.textContent = speedTier.label;
+        els.speedTierBadge.className = `inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold border ${speedTier.cls}`;
+        els.curlReadout.textContent = `${state.targetCurl.toFixed(1)} ft`;
+        els.stoneStatusBadge.textContent = `${rec.stoneProfile.label} • ${rec.stoneProfile.daysAgo}d ago`;
+        els.stoneStatusBadge.className = `inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold border ${rec.stoneProfile.badgeCls}`;
+        els.sheetsInUseReadout.textContent = `${state.sheetsInUse} active`;
+
+        els.kpiDewPoint.textContent = formatTemp(rec.dewPointF);
+        els.kpiDewDelta.textContent = `${formatDeltaTemp(rec.dpDiff)} vs ice`;
+        els.kpiFrostBadge.textContent = rec.frostStatus;
+        els.kpiFrostBadge.className = `inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-extrabold tracking-wide border ${rec.frostCls}`;
+        els.spectrumPin.style.left = `${rec.pinPct}%`;
+
+        els.kpiApexStyle.textContent = `APEX ${rec.holeCount}`;
+        els.kpiMethod.textContent = rec.passesLabel;
+        els.inventoryClampedPill.classList.toggle('hidden', !rec.inventoryClamped);
+
+        els.kpiMidgameIce.innerHTML = `Ice &rarr; ${formatTemp(rec.midGameIceF)}`;
+        els.kpiMidgameDetail.textContent = `Est. ${formatDeltaTemp(rec.estIceRiseF)} ice rise • ${formatDeltaTemp(rec.estDpCreepF)} dew point creep`;
+
+        els.clubOffsetIndicator.classList.toggle('hidden', !rec.hasClubCalibration);
+        els.setupBadge.textContent = state.playType === 'competitive' ? 'Competitive Double' : 'Club / League';
+
+        if (state.playType === 'competitive') {
+          els.pebblePassesContainer.innerHTML = `
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="rounded-xl bg-slate-800/90 border border-slate-700 p-4 space-y-1.5">
+                <div class="text-[11px] font-bold uppercase tracking-wider text-sky-400">Pass 1 — Base Pebble</div>
+                <div class="text-xl font-extrabold text-white">${DRILL_LABELS[rec.baseDrill]}</div>
+                <div class="text-sm font-bold text-sky-300 tabular-nums">Water: ${formatTemp(rec.baseWaterF)}</div>
+                <div class="text-[11px] text-slate-400">APEX ${rec.holeCount} &bull; Build solid foundation</div>
+              </div>
+              <div class="rounded-xl bg-slate-800/90 border border-sky-500/40 p-4 space-y-1.5">
+                <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Pass 2 — Top Pebble</div>
+                <div class="text-xl font-extrabold text-white">${DRILL_LABELS[rec.topDrill]}</div>
+                <div class="text-sm font-bold text-emerald-300 tabular-nums">Water: ${formatTemp(rec.topWaterF)}</div>
+                <div class="text-[11px] text-slate-400">APEX ${rec.holeCount} &bull; Sets final speed &amp; curl</div>
+              </div>
+            </div>
+          `;
+        } else {
+          els.pebblePassesContainer.innerHTML = `
+            <div class="rounded-xl bg-slate-800/90 border border-sky-500/40 p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+              <div>
+                <div class="text-[11px] font-bold uppercase tracking-wider text-sky-400">Single Pebble Pass</div>
+                <div class="text-2xl font-extrabold text-white mt-0.5">${DRILL_LABELS[rec.singleDrill]}</div>
+                <div class="text-xs text-slate-400 mt-0.5">APEX ${rec.holeCount} Head</div>
+              </div>
+              <div class="sm:text-right">
+                <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Target Water Temp</div>
+                <div class="text-3xl font-black text-sky-300 tabular-nums">${formatTemp(rec.topWaterF)}</div>
+              </div>
+            </div>
+          `;
+        }
+
+        els.walkingPaceReadout.textContent = rec.paceText;
+        els.nipReadout.textContent = rec.nipAdvice;
+        els.speedTuningSummary.textContent = rec.tuningSummary;
+
+        if (!rec.warnings.length) {
+          els.warningCountBadge.textContent = 'All Clear';
+          els.warningCountBadge.className = 'text-xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-200';
+          els.warningsList.innerHTML = `
+            <div class="p-3.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/60 text-xs sm:text-sm text-emerald-800 dark:text-emerald-200 font-medium">
+              Conditions are well balanced for your target speed (${state.rockSpeed.toFixed(1)}s) and curl (${state.targetCurl.toFixed(1)} ft). No immediate flags.
+            </div>
+          `;
+        } else {
+          els.warningCountBadge.textContent = `${rec.warnings.length} Note${rec.warnings.length > 1 ? 's' : ''}`;
+          els.warningCountBadge.className = 'text-xs font-bold px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-900/50 text-amber-800 dark:text-amber-200';
+          els.warningsList.innerHTML = rec.warnings.map((w) => {
+            const style = w.level === 'danger'
+              ? 'bg-red-50 dark:bg-red-950/40 border-red-200 dark:border-red-800/70 text-red-800 dark:text-red-200'
+              : w.level === 'warn'
+                ? 'bg-amber-50 dark:bg-amber-950/40 border-amber-200 dark:border-amber-800/70 text-amber-800 dark:text-amber-200'
+                : 'bg-sky-50 dark:bg-sky-950/40 border-sky-200 dark:border-sky-800/70 text-sky-800 dark:text-sky-200';
+            return `<div class="p-3 rounded-xl border text-xs sm:text-sm font-medium leading-relaxed ${style}">${w.text}</div>`;
+          }).join('');
+        }
+
+        els.syncRecPaceVal.textContent = `${rec.recommendedTimerSec}s`;
+        els.swTargetDisplay.textContent = `${state.rockSpeed.toFixed(2)}s`;
+        els.tsLiveContext.textContent = `Ice ${formatTemp(rec.effIceTempF)} • DP ${formatTemp(rec.dewPointF)} • ${state.tds} ppm`;
+        renderTroubleshooter();
+        renderLogbook();
+      }
+
+      // =========================================================================
+      // 6. TAB NAVIGATION
+      // =========================================================================
+      function switchTab(tabName) {
+        state.activeTab = tabName;
+        document.querySelectorAll('.tab-panel').forEach((panel) => {
+          panel.classList.toggle('hidden', panel.id !== `tab-${tabName}`);
+        });
+        document.querySelectorAll('.nav-tab').forEach((btn) => {
+          const isActive = btn.dataset.tab === tabName;
+          btn.className = `nav-tab shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2 transition-all ${
+            isActive
+              ? 'bg-sky-600 text-white shadow-sm'
+              : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
+          }`;
+        });
+      }
+
+      // =========================================================================
+      // 7. ON-ICE TIMERS (PACE METRONOME & HOG-TO-HOG STOPWATCH)
+      // =========================================================================
+      let audioCtx = null;
+      function playBeep(freq = 880, durationMs = 130) {
+        if (!paceState.soundOn) return;
+        try {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (!AudioContextClass) return;
+          // Without this, the iPhone silent switch mutes the beeps
+          if (navigator.audioSession) navigator.audioSession.type = 'playback';
+          if (!audioCtx) audioCtx = new AudioContextClass();
+          // iOS also reports 'interrupted' after a call or screen lock
+          if (audioCtx.state !== 'running') audioCtx.resume();
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.value = freq;
+          gain.gain.setValueAtTime(0.18, audioCtx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + durationMs / 1000);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start();
+          osc.stop(audioCtx.currentTime + durationMs / 1000);
+        } catch (err) {
+          // Ignore audio restrictions
+        }
+      }
+
+      // Keep the screen awake during a walk; iOS pauses the timer and beeps when it locks
+      let wakeLock = null;
+      async function holdScreenAwake() {
+        if (!navigator.wakeLock) return;
+        try {
+          const lock = await navigator.wakeLock.request('screen');
+          if (!paceState.running || (wakeLock && !wakeLock.released)) lock.release();
+          else wakeLock = lock;
+        } catch (err) {
+          // Not available (e.g. Low Power Mode)
+        }
+      }
+      function letScreenSleep() {
+        if (wakeLock) wakeLock.release();
+        wakeLock = null;
+      }
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible' && paceState.running) holdScreenAwake();
+      });
+
+      const paceState = {
+        targetSec: 48,
+        running: false,
+        startTime: 0,
+        elapsedMs: 0,
+        rafId: null,
+        soundOn: true,
+        triggeredMarks: new Set(),
+      };
+
+      function updatePaceSplitsUI() {
+        const t = paceState.targetSec;
+        document.getElementById('pace-target-slider').value = t;
+        document.getElementById('pace-target-display').textContent = `${t}s`;
+        document.getElementById('split-near-hog').textContent = `${(t * 0.25).toFixed(1)}s`;
+        document.getElementById('split-center').textContent = `${(t * 0.5).toFixed(1)}s`;
+        document.getElementById('split-far-hog').textContent = `${(t * 0.75).toFixed(1)}s`;
+        document.getElementById('split-finish').textContent = `${t.toFixed(1)}s`;
+      }
+
+      function tickPaceTimer() {
+        if (!paceState.running) return;
+        paceState.elapsedMs = performance.now() - paceState.startTime;
+        const sec = paceState.elapsedMs / 1000;
+        const pct = clamp((sec / paceState.targetSec) * 100, 0, 100);
+
+        document.getElementById('pace-elapsed-display').textContent = `${sec.toFixed(1).padStart(4, '0')}s`;
+        document.getElementById('pace-progress-bar').style.width = `${pct}%`;
+
+        let zone = 'Hack → Near Hog';
+        if (pct >= 100) {
+          zone = 'FINISH — Stop at Hack!';
+          if (!paceState.triggeredMarks.has(100)) {
+            paceState.triggeredMarks.add(100);
+            playBeep(1175, 320);
+            stopPaceTimer(true);
+          }
+        } else if (pct >= 75) {
+          zone = 'Far Hog → Far Hack';
+          if (!paceState.triggeredMarks.has(75)) {
+            paceState.triggeredMarks.add(75);
+            playBeep(880, 140);
+          }
+        } else if (pct >= 50) {
+          zone = 'Center → Far Hog';
+          if (!paceState.triggeredMarks.has(50)) {
+            paceState.triggeredMarks.add(50);
+            playBeep(784, 140);
+          }
+        } else if (pct >= 25) {
+          zone = 'Near Hog → Center';
+          if (!paceState.triggeredMarks.has(25)) {
+            paceState.triggeredMarks.add(25);
+            playBeep(660, 140);
+          }
+        }
+        document.getElementById('pace-zone-display').textContent = zone;
+
+        if (paceState.running) {
+          paceState.rafId = requestAnimationFrame(tickPaceTimer);
+        }
+      }
+
+      function stopPaceTimer(finished = false) {
+        paceState.running = false;
+        letScreenSleep();
+        if (paceState.rafId) cancelAnimationFrame(paceState.rafId);
+        const btn = document.getElementById('pace-start-btn');
+        btn.textContent = finished ? 'START WALK' : 'RESUME WALK';
+        btn.className = 'col-span-2 py-4 rounded-2xl bg-sky-600 hover:bg-sky-700 active:scale-[0.99] text-white font-extrabold text-base shadow-sm transition-all';
+      }
+
+      function resetPaceTimer() {
+        paceState.running = false;
+        letScreenSleep();
+        if (paceState.rafId) cancelAnimationFrame(paceState.rafId);
+        paceState.elapsedMs = 0;
+        paceState.triggeredMarks.clear();
+        document.getElementById('pace-elapsed-display').textContent = '00.0s';
+        document.getElementById('pace-progress-bar').style.width = '0%';
+        document.getElementById('pace-zone-display').textContent = 'Ready at Hack';
+        const btn = document.getElementById('pace-start-btn');
+        btn.textContent = 'START WALK';
+        btn.className = 'col-span-2 py-4 rounded-2xl bg-sky-600 hover:bg-sky-700 active:scale-[0.99] text-white font-extrabold text-base shadow-sm transition-all';
+      }
+
+      const swState = {
+        running: false,
+        startTime: 0,
+        elapsedMs: 0,
+        rafId: null,
+        throws: [],
+      };
+
+      function tickStopwatch() {
+        if (!swState.running) return;
+        swState.elapsedMs = performance.now() - swState.startTime;
+        document.getElementById('sw-time-display').textContent = `${(swState.elapsedMs / 1000).toFixed(2)}s`;
+        swState.rafId = requestAnimationFrame(tickStopwatch);
+      }
+
+      function renderStopwatchThrows() {
+        const list = document.getElementById('sw-throws-list');
+        const avgBadge = document.getElementById('sw-avg-badge');
+        const sendBtn = document.getElementById('sw-send-to-log-btn');
+
+        if (!swState.throws.length) {
+          list.innerHTML = '<span class="text-xs text-slate-400">Stopped throws appear here automatically.</span>';
+          avgBadge.textContent = 'Avg: —';
+          sendBtn.disabled = true;
+          return;
+        }
+
+        const avg = swState.throws.reduce((a, b) => a + b, 0) / swState.throws.length;
+        avgBadge.textContent = `Avg: ${avg.toFixed(2)}s (${swState.throws.length})`;
+        sendBtn.disabled = false;
+        list.innerHTML = swState.throws.map((t, idx) =>
+          `<span class="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs font-extrabold tabular-nums">#${idx + 1}: ${t.toFixed(2)}s</span>`
+        ).join('');
+      }
+
+      // =========================================================================
+      // 8. ICE TROUBLESHOOTER
+      // =========================================================================
+      function renderTroubleshooter() {
+        if (!lastRec) return;
+        const r = lastRec;
+
+        document.querySelectorAll('.symptom-card').forEach((card) => {
+          const active = card.dataset.symptom === state.selectedSymptom;
+          card.className = `symptom-card text-left p-4 rounded-xl border-2 transition-all ${
+            active
+              ? 'border-sky-500 bg-sky-50/70 dark:bg-sky-950/50 shadow-sm'
+              : 'border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 hover:border-sky-300 dark:hover:border-slate-600'
+          }`;
+        });
+
+        const diagnoses = {
+          dying_house: {
+            title: 'Diagnosis: Rocks Dying in the House (Heavy / Dragging)',
+            causes: [
+              r.dpDiff >= 4.0 ? `Frost drag detected: Dew point is ${formatDeltaTemp(r.dpDiff)} above ice temp.` : null,
+              r.effIceTempF > 25.2 ? `Warm ice (${formatTemp(r.effIceTempF)}) softens pebble tips and increases contact drag.` : null,
+              r.stoneProfile.tier === 'fresh' ? `Sharp ${r.stoneProfile.grit}-grit stones (${r.stoneProfile.daysAgo}d old) bite aggressively at slow speeds.` : null,
+              state.drawsSinceScrape >= 3 ? `Heavy traffic (${state.drawsSinceScrape}+ draws since scrape) creates grooved, slow houses.` : null,
+              'Pebble droplets may be too tall/un-nipped or water temp too cool.',
+            ].filter(Boolean),
+            actions: [
+              `Raise top pebble water temp by +4 to +6°F (try ${formatTemp(r.topWaterF + 5)}).`,
+              'Perform a crisp, flat nip across the full sheet—especially through both houses.',
+              r.dpDiff >= 4.0 ? 'Boost dehumidifier and run a light mop pass before next draw.' : 'Drop ice setpoint by 0.5°F if ice feels soft.',
+            ],
+          },
+          straight_ice: {
+            title: 'Diagnosis: Ice Running Straight / Low Curl',
+            causes: [
+              r.stoneProfile.tier === 'polished' ? `Polished running bands (${r.stoneProfile.shortSpec}) lack bite to finish.` : null,
+              r.effIceTempF < 22.5 ? `Cold ice (${formatTemp(r.effIceTempF)}) reduces pebble deformation and limits curl.` : null,
+              'Over-nipping or very hot water can flatten pebble tops into broad, straight-gliding pads.',
+            ].filter(Boolean),
+            actions: [
+              `Drop pebble water temp by 3–5°F (try ${formatTemp(r.topWaterF - 4)}) so droplets freeze slightly taller.`,
+              'Ease off nipping pressure or skip the nip on a single club pass.',
+              r.stoneProfile.tier === 'polished' ? 'Schedule a 100-grit stone touch-up to restore running band grip.' : 'Step one drill size coarser if using a #77 head.',
+            ],
+          },
+          excessive_curl: {
+            title: 'Diagnosis: Excessive Curl / Late Hook',
+            causes: [
+              r.stoneProfile.tier === 'fresh' ? `Freshly textured stones (${r.stoneProfile.shortSpec}) create aggressive late finish.` : null,
+              r.effIceTempF > 25.0 ? `Warmer ice (${formatTemp(r.effIceTempF)}) allows stones to dig deeper into pebble.` : null,
+              'Cool pebble water or heavy, un-nipped droplets amplify curl.',
+            ].filter(Boolean),
+            actions: [
+              `Raise water temp +3 to +4°F (try ${formatTemp(r.topWaterF + 4)}) to widen pebble tops.`,
+              'Add a firm, even nip to knock down sharp pebble shoulders.',
+              'Cool ice plant 0.5–1.0°F if surface is above 25.0°F.',
+            ],
+          },
+          heavy_frost: {
+            title: 'Diagnosis: Heavy Frost Building by End 4–5',
+            causes: [
+              `Current dew point is ${formatTemp(r.dewPointF)} vs ice ${formatTemp(r.effIceTempF)} (${formatDeltaTemp(r.dpDiff)}).`,
+              state.crowdLoad === 'bonspiel' ? `Bonspiel crowd across ${state.sheetsInUse} sheets adds major moisture load.` : 'Warm humid air from lobby/doors is condensing on cold ice.',
+            ],
+            actions: [
+              'Run dehumidifiers continuously 2+ hours before draw and keep lobby doors sealed.',
+              'Warm ice temp slightly (+0.5 to +1.0°F) if safe, to narrow the dew-point gap.',
+              'Use a sturdier head (#74–#75) and nip right before game time.',
+            ],
+          },
+          pebble_breakdown: {
+            title: 'Diagnosis: Pebble Breaking Down Early (Glassy by End 6)',
+            causes: [
+              r.dpDiff < -1.5 ? `Sublimation risk: dry air (${state.rh}% RH) is evaporating fine pebble tips.` : null,
+              state.tds > 80 ? `High mineral water (${state.tds} ppm TDS) forms weaker, softer pebble crystals.` : null,
+              'Walking too fast or using too fine a head (#77) leaves insufficient ice volume.',
+            ].filter(Boolean),
+            actions: [
+              'Slow walking pace by 3–5 seconds per sheet for fuller droplet coverage.',
+              'Step one drill size coarser (e.g., #76 → #75) or add a dedicated base pebble pass.',
+              state.tds > 80 ? 'Check RO filters/membranes—bringing TDS under 20 ppm dramatically improves durability.' : 'Reduce nipping pressure so more pebble height remains.',
+            ],
+          },
+          runs_falls: {
+            title: 'Diagnosis: Runs, Falls, or Dished Sheet',
+            causes: [
+              state.bladeCond === 'dull' ? 'Dull scraper blade leaves uneven ridges and high/low lanes.' : null,
+              state.drawsSinceScrape >= 3 ? `${state.drawsSinceScrape}+ draws without a scrape wears down the center faster than the edges.` : null,
+              'Uneven pebble swing arc (overlapping center or starving edges) builds a crown or dish.',
+            ].filter(Boolean),
+            actions: [
+              'Perform a full level scrape with a sharp blade, checking overlaps carefully.',
+              'Check your pebble swing arc—keep the wand sweeping evenly to the sidelines.',
+              'Verify refrigeration header temperatures on outside sheets for cold-wall contraction.',
+            ],
+          },
+        };
+
+        const d = diagnoses[state.selectedSymptom] || diagnoses.dying_house;
+        els.troubleshooterOutput.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
+            <h3 class="text-base sm:text-lg font-extrabold text-sky-300">${d.title}</h3>
+            <span class="text-[11px] font-bold px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300">Cross-Referenced Live</span>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="rounded-xl bg-slate-800/70 border border-slate-700/80 p-4 space-y-2">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-amber-300">Likely Causes in Your Shed</div>
+              <ul class="list-disc list-inside space-y-1.5 text-xs sm:text-sm text-slate-200 leading-relaxed">
+                ${d.causes.map((c) => `<li>${c}</li>`).join('')}
+              </ul>
+            </div>
+            <div class="rounded-xl bg-sky-950/60 border border-sky-500/30 p-4 space-y-2">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-300">Recommended Next-Draw Fixes</div>
+              <ul class="list-disc list-inside space-y-1.5 text-xs sm:text-sm text-slate-100 leading-relaxed">
+                ${d.actions.map((a) => `<li>${a}</li>`).join('')}
+              </ul>
+            </div>
+          </div>
+        `;
+      }
+
+      // =========================================================================
+      // 9. DRAW LOGBOOK & CSV EXPORT
+      // =========================================================================
+      function renderLogbook() {
+        els.logbookCountPill.textContent = String(state.logbook.length);
+        if (!state.logbook.length) {
+          els.logbookTbody.innerHTML = `
+            <tr>
+              <td colspan="6" class="py-8 text-center text-slate-400 text-sm">
+                No draws logged yet. Tap <strong>Log This Draw</strong> on the Pebble Advisor tab or add an entry above.
+              </td>
+            </tr>
+          `;
+          return;
+        }
+
+        els.logbookTbody.innerHTML = state.logbook.map((row) => {
+          const rotNum = row.actualRotation != null && row.actualRotation !== '' ? Number(row.actualRotation) : null;
+          let rotTag = '';
+          if (rotNum !== null) {
+            if (rotNum < 2.0) rotTag = ' <span class="px-1.5 py-0.5 rounded bg-amber-100 dark:bg-amber-900/50 text-amber-800 dark:text-amber-200 text-[10px] font-bold">Light Rot</span>';
+            else if (rotNum > 4.5) rotTag = ' <span class="px-1.5 py-0.5 rounded bg-indigo-100 dark:bg-indigo-900/50 text-indigo-800 dark:text-indigo-200 text-[10px] font-bold">Heavy Spin</span>';
+          }
+          const curlStr = row.actualCurl != null && row.actualCurl !== ''
+            ? `${row.actualCurl} ft${rotNum !== null ? ` @ ${rotNum}r` : ''}${row.actualTurn ? ` (${row.actualTurn})` : ''}${rotTag}`
+            : '—';
+          const speedStr = row.actualSpeed != null && row.actualSpeed !== ''
+            ? `${Number(row.actualSpeed).toFixed(2)}s`
+            : `Target ${Number(row.targetSpeed || 14.2).toFixed(1)}s`;
+
+          return `
+            <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/40 transition-colors">
+              <td class="py-3 pr-3 align-top">
+                <div class="font-bold text-slate-900 dark:text-white">${row.sheetLabel}</div>
+                <div class="text-[11px] text-slate-400">${row.timestamp}</div>
+              </td>
+              <td class="py-3 px-3 align-top tabular-nums text-slate-600 dark:text-slate-300">
+                ${formatTemp(row.iceTempF)} / ${formatTemp(row.airTempF)} / ${row.rh}%
+              </td>
+              <td class="py-3 px-3 align-top">
+                <div class="font-semibold text-slate-800 dark:text-slate-200">${row.pebbleSpec}</div>
+                <div class="text-[11px] text-slate-400">Stones: ${row.stoneSpec || '—'}</div>
+              </td>
+              <td class="py-3 px-3 align-top">
+                <div class="font-bold text-sky-700 dark:text-sky-400 tabular-nums">${speedStr}</div>
+                <div class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">${curlStr}</div>
+              </td>
+              <td class="py-3 px-3 align-top text-slate-600 dark:text-slate-300 max-w-xs">${row.notes || '—'}</td>
+              <td class="py-3 pl-3 align-top text-right">
+                <button type="button" data-delete-log="${row.id}" class="text-xs font-bold text-slate-400 hover:text-red-500">Delete</button>
+              </td>
+            </tr>
+          `;
+        }).join('');
+      }
+
+      function addCurrentDrawToLog(overrides = {}) {
+        const rec = lastRec || computeRecommendations();
+        const nowStr = new Date().toLocaleString([], { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+        const pebbleSpec = state.playType === 'competitive'
+          ? `APEX ${rec.holeCount} #${rec.baseDrill}/#${rec.topDrill} @ ${formatTemp(rec.baseWaterF)}/${formatTemp(rec.topWaterF)}`
+          : `APEX ${rec.holeCount} #${rec.singleDrill} @ ${formatTemp(rec.topWaterF)}`;
+
+        const entry = {
+          id: 'log-' + Date.now(),
+          timestamp: nowStr,
+          sheetLabel: overrides.sheetLabel || `${rec.sheet ? rec.sheet.label : 'Base'} — ${state.playType === 'competitive' ? 'Competitive' : 'League'}`,
+          iceTempF: rec.effIceTempF,
+          airTempF: state.airTempF,
+          rh: state.rh,
+          pebbleSpec,
+          stoneSpec: rec.stoneProfile.shortSpec,
+          targetSpeed: state.rockSpeed,
+          actualSpeed: overrides.actualSpeed ?? '',
+          actualCurl: overrides.actualCurl ?? '',
+          actualRotation: overrides.actualRotation ?? '',
+          actualTurn: overrides.actualTurn ?? 'Both',
+          notes: overrides.notes ?? '',
+        };
+
+        state.logbook.unshift(entry);
+        savePersistentState();
+        renderLogbook();
+        showToast('Draw saved to logbook!');
+      }
+
+      async function exportLogbookCSV() {
+        const headers = ['Timestamp', 'Sheet/Draw', 'Ice Temp (F)', 'Air Temp (F)', 'RH (%)', 'Pebble Spec', 'Stone Spec', 'Target Speed (s)', 'Actual Speed (s)', 'Curl (ft)', 'Rotation (Revs)', 'Turn', 'Notes'];
+        const escapeCell = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
+        const rows = state.logbook.map((r) => [
+          r.timestamp, r.sheetLabel, r.iceTempF.toFixed(1), r.airTempF.toFixed(1), r.rh,
+          r.pebbleSpec, r.stoneSpec || '', r.targetSpeed, r.actualSpeed, r.actualCurl,
+          r.actualRotation, r.actualTurn, r.notes,
+        ].map(escapeCell).join(','));
+
+        const csv = [headers.join(','), ...rows].join('\n');
+        const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+        const filename = `ice_buddy_logbook_${new Date().toISOString().slice(0, 10)}.csv`;
+
+        // iPhone: use the share sheet (Save to Files, Mail...); downloads are unreliable in home-screen apps
+        if (/iPhone|iPad|iPod/.test(navigator.userAgent) && navigator.canShare) {
+          const file = new File([blob], filename, { type: 'text/csv' });
+          if (navigator.canShare({ files: [file] })) {
+            try {
+              await navigator.share({ files: [file] });
+              return;
+            } catch (err) {
+              if (err.name === 'AbortError') return; // user closed the share sheet
+            }
+          }
+        }
+
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 10000); // Safari needs the URL to outlive the click
+        showToast('CSV exported!');
+      }
+
+      // =========================================================================
+      // 10. CLIPBOARD, TOAST & CLUB CALIBRATION MODAL
+      // =========================================================================
+      let toastTimer = null;
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        document.getElementById('toast-message').textContent = msg;
+        toast.classList.remove('translate-y-16', 'opacity-0', 'pointer-events-none');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.add('translate-y-16', 'opacity-0', 'pointer-events-none');
+        }, 2600);
+      }
+
+      async function copyLogbookSummary() {
+        const rec = lastRec || computeRecommendations();
+        const passSummary = state.playType === 'competitive'
+          ? `Base: ${DRILL_LABELS[rec.baseDrill]} @ ${formatTemp(rec.baseWaterF)} | Top: ${DRILL_LABELS[rec.topDrill]} @ ${formatTemp(rec.topWaterF)}`
+          : `Single: ${DRILL_LABELS[rec.singleDrill]} @ ${formatTemp(rec.topWaterF)}`;
+
+        const text = [
+          'ICE BUDDY BY APEX NORTH MFG — DRAW SUMMARY',
+          `Sheet: ${rec.sheet ? rec.sheet.label : 'Base'} | Ice: ${formatTemp(rec.effIceTempF)} | Air: ${formatTemp(state.airTempF)} | RH: ${state.rh}%`,
+          `Dew Point: ${formatTemp(rec.dewPointF)} (${rec.frostStatus}) | Water TDS: ${state.tds} ppm`,
+          `Target Speed: ${state.rockSpeed.toFixed(1)}s | Target Curl: ${state.targetCurl.toFixed(1)} ft | Stones: ${rec.stoneProfile.shortSpec}`,
+          `Apex Head: APEX ${rec.holeCount} | ${passSummary}`,
+          `Pace: ${rec.paceText} | Nip: ${rec.nipAdvice}`,
+        ].join('\n');
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          try {
+            await navigator.clipboard.writeText(text);
+            showToast('Summary copied to clipboard!');
+            return;
+          } catch (err) {
+            // Fall through to the older method
+          }
+        }
+
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+          document.execCommand('copy');
+          showToast('Summary copied to clipboard!');
+        } catch (err) {
+          showToast('Could not copy automatically.');
+        }
+        document.body.removeChild(textarea);
+      }
+
+      function openSettingsModal() {
+        const cal = state.calibration;
+        document.getElementById('cal-water-offset').value = cal.waterOffsetF;
+        document.getElementById('cal-water-offset-val').textContent = `${cal.waterOffsetF >= 0 ? '+' : ''}${cal.waterOffsetF}°F`;
+        document.getElementById('cal-pace-offset').value = cal.paceOffsetSec;
+        document.getElementById('cal-pace-offset-val').textContent = `${cal.paceOffsetSec >= 0 ? '+' : ''}${cal.paceOffsetSec} sec`;
+
+        document.querySelectorAll('.inv-drill-cb').forEach((cb) => {
+          cb.checked = cal.ownedDrills.includes(Number(cb.value));
+        });
+        document.querySelectorAll('.inv-hole-cb').forEach((cb) => {
+          cb.checked = cal.ownedHoles.includes(cb.value);
+        });
+
+        const editor = document.getElementById('sheet-offsets-editor');
+        editor.innerHTML = cal.sheetOffsets.filter((s) => s.id !== 'base').map((s) => `
+          <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex items-center justify-between gap-2">
+            <span class="text-xs font-bold">${s.label}</span>
+            <input type="number" step="0.1" min="-5" max="5" data-sheet-offset-id="${s.id}" value="${s.offsetF.toFixed(1)}" class="w-16 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 px-2 py-1 text-xs font-bold text-right tabular-nums" />
+          </div>
+        `).join('');
+
+        const modal = document.getElementById('settings-modal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+
+      function closeSettingsModal() {
+        const modal = document.getElementById('settings-modal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      // =========================================================================
+      // 11. EVENT LISTENERS
+      // =========================================================================
+      document.querySelectorAll('.nav-tab').forEach((btn) => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+      });
+
+      els.unitBtnF.addEventListener('click', () => {
+        state.unit = 'F';
+        syncSlidersToUnit();
+        savePersistentState();
+        render();
+      });
+      els.unitBtnC.addEventListener('click', () => {
+        state.unit = 'C';
+        syncSlidersToUnit();
+        savePersistentState();
+        render();
+      });
+      els.themeToggleBtn.addEventListener('click', () => {
+        state.darkMode = !state.darkMode;
+        applyDarkModeClass();
+        savePersistentState();
+      });
+
+      document.querySelectorAll('.preset-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const p = PRESETS[btn.dataset.preset];
+          if (!p) return;
+          Object.assign(state, p);
+          syncSlidersToUnit();
+          render();
+          showToast(`Loaded "${btn.textContent.trim()}" preset`);
+        });
+      });
+
+      els.sheetSelectorBar.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-sheet-id]');
+        if (!btn) return;
+        state.activeSheetId = btn.dataset.sheetId;
+        render();
+      });
+
+      els.iceSlider.addEventListener('input', (e) => {
+        const v = parseFloat(e.target.value);
+        state.iceTempF = state.unit === 'C' ? cToF(v) : v;
+        render();
+      });
+      els.airSlider.addEventListener('input', (e) => {
+        const v = parseFloat(e.target.value);
+        state.airTempF = state.unit === 'C' ? cToF(v) : v;
+        render();
+      });
+      els.rhSlider.addEventListener('input', (e) => {
+        state.rh = parseInt(e.target.value, 10);
+        render();
+      });
+      els.tdsSlider.addEventListener('input', (e) => {
+        state.tds = parseInt(e.target.value, 10);
+        render();
+      });
+      document.querySelectorAll('[data-tds-quick]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.tds = parseInt(btn.dataset.tdsQuick, 10);
+          els.tdsSlider.value = state.tds;
+          render();
+        });
+      });
+      els.speedSlider.addEventListener('input', (e) => {
+        state.rockSpeed = parseFloat(e.target.value);
+        render();
+      });
+      els.curlSlider.addEventListener('input', (e) => {
+        state.targetCurl = parseFloat(e.target.value);
+        render();
+      });
+
+      els.stoneDateInput.addEventListener('change', (e) => {
+        state.stoneDate = e.target.value || getDefaultStoneDate();
+        savePersistentState();
+        render();
+      });
+      els.stoneMethodSelect.addEventListener('change', (e) => {
+        state.stoneMethod = e.target.value;
+        savePersistentState();
+        render();
+      });
+      els.stoneGritSelect.addEventListener('change', (e) => {
+        state.stoneGrit = parseInt(e.target.value, 10);
+        savePersistentState();
+        render();
+      });
+
+      els.playBtnClub.addEventListener('click', () => { state.playType = 'club'; render(); });
+      els.playBtnCompetitive.addEventListener('click', () => { state.playType = 'competitive'; render(); });
+      els.drawsScrapeSelect.addEventListener('change', (e) => { state.drawsSinceScrape = parseInt(e.target.value, 10); render(); });
+      els.bladeSelect.addEventListener('change', (e) => { state.bladeCond = e.target.value; render(); });
+      els.sheetsInUseSlider.addEventListener('input', (e) => { state.sheetsInUse = parseInt(e.target.value, 10); render(); });
+      els.crowdSelect.addEventListener('change', (e) => { state.crowdLoad = e.target.value; render(); });
+
+      document.querySelectorAll('[data-nudge]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const [key, rawDir] = btn.dataset.nudge.split(':');
+          const dir = Number(rawDir);
+          if (key === 'ice') {
+            const stepF = state.unit === 'C' ? 0.18 : 0.1;
+            state.iceTempF = clamp(Number((state.iceTempF + dir * stepF).toFixed(2)), 15.0, 30.0);
+          } else if (key === 'air') {
+            const stepF = state.unit === 'C' ? 0.9 : 0.5;
+            state.airTempF = clamp(Number((state.airTempF + dir * stepF).toFixed(2)), 30.0, 65.0);
+          } else if (key === 'rh') {
+            state.rh = clamp(state.rh + dir, 15, 90);
+          } else if (key === 'tds') {
+            state.tds = clamp(state.tds + dir, 0, 300);
+          } else if (key === 'speed') {
+            state.rockSpeed = clamp(Number((state.rockSpeed + dir * 0.1).toFixed(1)), 12.5, 16.0);
+          } else if (key === 'curl') {
+            state.targetCurl = clamp(Number((state.targetCurl + dir * 0.5).toFixed(1)), 2.0, 7.0);
+          }
+          syncSlidersToUnit();
+          render();
+        });
+      });
+
+      document.getElementById('launch-pace-timer-btn').addEventListener('click', () => {
+        if (lastRec) {
+          paceState.targetSec = lastRec.recommendedTimerSec;
+          updatePaceSplitsUI();
+          resetPaceTimer();
+        }
+        switchTab('tools');
+      });
+      document.getElementById('quick-log-draw-btn').addEventListener('click', () => addCurrentDrawToLog());
+      document.getElementById('copy-summary-btn').addEventListener('click', copyLogbookSummary);
+
+      document.getElementById('pace-sound-toggle').addEventListener('click', () => {
+        paceState.soundOn = !paceState.soundOn;
+        document.getElementById('pace-sound-label').textContent = `Audio: ${paceState.soundOn ? 'ON' : 'OFF'}`;
+      });
+      document.getElementById('sync-rec-pace-btn').addEventListener('click', () => {
+        if (!lastRec) return;
+        paceState.targetSec = lastRec.recommendedTimerSec;
+        updatePaceSplitsUI();
+        resetPaceTimer();
+        showToast(`Pace synced to ${paceState.targetSec}s`);
+      });
+      document.getElementById('pace-target-slider').addEventListener('input', (e) => {
+        paceState.targetSec = parseInt(e.target.value, 10);
+        updatePaceSplitsUI();
+      });
+      document.getElementById('pace-minus-btn').addEventListener('click', () => {
+        paceState.targetSec = clamp(paceState.targetSec - 1, 25, 65);
+        updatePaceSplitsUI();
+      });
+      document.getElementById('pace-plus-btn').addEventListener('click', () => {
+        paceState.targetSec = clamp(paceState.targetSec + 1, 25, 65);
+        updatePaceSplitsUI();
+      });
+      document.getElementById('pace-start-btn').addEventListener('click', () => {
+        if (paceState.running) {
+          stopPaceTimer(false);
+        } else {
+          if (paceState.elapsedMs >= paceState.targetSec * 1000) {
+            paceState.elapsedMs = 0;
+            paceState.triggeredMarks.clear();
+          }
+          paceState.running = true;
+          paceState.startTime = performance.now() - paceState.elapsedMs;
+          playBeep(523, 100);
+          holdScreenAwake();
+          const btn = document.getElementById('pace-start-btn');
+          btn.textContent = 'PAUSE WALK';
+          btn.className = 'col-span-2 py-4 rounded-2xl bg-amber-600 hover:bg-amber-700 active:scale-[0.99] text-white font-extrabold text-base shadow-sm transition-all';
+          tickPaceTimer();
+        }
+      });
+      document.getElementById('pace-reset-btn').addEventListener('click', resetPaceTimer);
+
+      document.getElementById('sw-toggle-btn').addEventListener('click', () => {
+        const btn = document.getElementById('sw-toggle-btn');
+        if (!swState.running) {
+          swState.running = true;
+          swState.elapsedMs = 0;
+          swState.startTime = performance.now();
+          btn.textContent = 'STOP';
+          btn.className = 'col-span-2 py-5 rounded-2xl bg-red-600 hover:bg-red-700 active:scale-[0.99] text-white font-black text-lg tracking-wide shadow-sm transition-all';
+          document.getElementById('sw-delta-display').textContent = 'Timing stone... tap STOP at far hog line';
+          tickStopwatch();
+        } else {
+          swState.running = false;
+          if (swState.rafId) cancelAnimationFrame(swState.rafId);
+          const sec = Number((swState.elapsedMs / 1000).toFixed(2));
+          btn.textContent = 'START';
+          btn.className = 'col-span-2 py-5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 active:scale-[0.99] text-white font-black text-lg tracking-wide shadow-sm transition-all';
+          if (sec >= 1.0) {
+            swState.throws.push(sec);
+            renderStopwatchThrows();
+            const diff = sec - state.rockSpeed;
+            const verdict = Math.abs(diff) <= 0.15 ? 'Dead on target!' : diff > 0 ? `${diff.toFixed(2)}s keener than target` : `${Math.abs(diff).toFixed(2)}s heavier than target`;
+            document.getElementById('sw-delta-display').textContent = verdict;
+          }
+        }
+      });
+      document.getElementById('sw-reset-btn').addEventListener('click', () => {
+        swState.running = false;
+        if (swState.rafId) cancelAnimationFrame(swState.rafId);
+        swState.elapsedMs = 0;
+        document.getElementById('sw-time-display').textContent = '0.00s';
+        document.getElementById('sw-delta-display').textContent = 'Tap START when stone crosses near hog line';
+        const btn = document.getElementById('sw-toggle-btn');
+        btn.textContent = 'START';
+        btn.className = 'col-span-2 py-5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 active:scale-[0.99] text-white font-black text-lg tracking-wide shadow-sm transition-all';
+      });
+      document.getElementById('sw-clear-throws-btn').addEventListener('click', () => {
+        swState.throws = [];
+        renderStopwatchThrows();
+      });
+      document.getElementById('sw-send-to-log-btn').addEventListener('click', () => {
+        if (!swState.throws.length) return;
+        const avg = swState.throws.reduce((a, b) => a + b, 0) / swState.throws.length;
+        document.getElementById('log-actual-speed').value = avg.toFixed(2);
+        switchTab('logbook');
+        showToast(`Loaded ${avg.toFixed(2)}s avg into Draw Logbook`);
+      });
+
+      document.querySelectorAll('.symptom-card').forEach((card) => {
+        card.addEventListener('click', () => {
+          state.selectedSymptom = card.dataset.symptom;
+          renderTroubleshooter();
+        });
+      });
+
+      document.getElementById('save-log-entry-btn').addEventListener('click', () => {
+        const sheetLabel = document.getElementById('log-sheet-input').value.trim();
+        const actualSpeed = document.getElementById('log-actual-speed').value.trim();
+        const actualCurl = document.getElementById('log-actual-curl').value.trim();
+        const actualRotation = document.getElementById('log-actual-rotation').value.trim();
+        const actualTurn = document.getElementById('log-actual-turn').value;
+        const notes = document.getElementById('log-notes-input').value.trim();
+        addCurrentDrawToLog({ sheetLabel, actualSpeed, actualCurl, actualRotation, actualTurn, notes });
+        document.getElementById('log-sheet-input').value = '';
+        document.getElementById('log-actual-speed').value = '';
+        document.getElementById('log-actual-curl').value = '';
+        document.getElementById('log-actual-rotation').value = '';
+        document.getElementById('log-notes-input').value = '';
+      });
+      document.getElementById('export-csv-btn').addEventListener('click', exportLogbookCSV);
+      els.logbookTbody.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-delete-log]');
+        if (!btn) return;
+        state.logbook = state.logbook.filter((r) => r.id !== btn.dataset.deleteLog);
+        savePersistentState();
+        renderLogbook();
+        showToast('Log entry deleted');
+      });
+
+      els.openSettingsBtn.addEventListener('click', openSettingsModal);
+      document.getElementById('close-settings-btn').addEventListener('click', closeSettingsModal);
+      document.getElementById('cal-water-offset').addEventListener('input', (e) => {
+        const v = Number(e.target.value);
+        document.getElementById('cal-water-offset-val').textContent = `${v >= 0 ? '+' : ''}${v}°F`;
+      });
+      document.getElementById('cal-pace-offset').addEventListener('input', (e) => {
+        const v = Number(e.target.value);
+        document.getElementById('cal-pace-offset-val').textContent = `${v >= 0 ? '+' : ''}${v} sec`;
+      });
+      document.getElementById('save-settings-btn').addEventListener('click', () => {
+        state.calibration.waterOffsetF = Number(document.getElementById('cal-water-offset').value);
+        state.calibration.paceOffsetSec = Number(document.getElementById('cal-pace-offset').value);
+
+        const drills = Array.from(document.querySelectorAll('.inv-drill-cb:checked')).map((cb) => Number(cb.value));
+        const holes = Array.from(document.querySelectorAll('.inv-hole-cb:checked')).map((cb) => cb.value);
+        state.calibration.ownedDrills = drills.length ? drills : [70, 71, 72, 73, 74, 75, 76, 77];
+        state.calibration.ownedHoles = holes.length ? holes : ['54-Hole', '64-Hole'];
+
+        document.querySelectorAll('[data-sheet-offset-id]').forEach((inp) => {
+          const sh = state.calibration.sheetOffsets.find((s) => s.id === inp.dataset.sheetOffsetId);
+          if (sh) sh.offsetF = clamp(parseFloat(inp.value) || 0, -5, 5);
+        });
+
+        savePersistentState();
+        closeSettingsModal();
+        render();
+        showToast('Club calibration applied!');
+      });
+      document.getElementById('reset-settings-btn').addEventListener('click', () => {
+        state.calibration = JSON.parse(JSON.stringify(DEFAULT_CALIBRATION));
+        savePersistentState();
+        openSettingsModal();
+        render();
+        showToast('Club settings reset to defaults');
+      });
+
+      // =========================================================================
+      // 12. ANDROID PWA SERVICE WORKER & INSTALL PROMPT
+      // =========================================================================
+      let deferredInstallPrompt = null;
+
+      function setupPWAManifest() {
+        if ('serviceWorker' in navigator && (window.location.protocol === 'https:' || window.location.hostname === 'localhost')) {
+          navigator.serviceWorker.register('./sw.js', { scope: './' }).catch((err) => {
+            console.warn('Ice Buddy SW registration skipped:', err);
+          });
+        }
+      }
+
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferredInstallPrompt = e;
+      });
+
+      function openInstallModal() {
+        const modal = document.getElementById('install-modal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+
+      function closeInstallModal() {
+        const modal = document.getElementById('install-modal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      document.getElementById('install-app-btn').addEventListener('click', async () => {
+        if (deferredInstallPrompt) {
+          try {
+            deferredInstallPrompt.prompt();
+            const choice = await deferredInstallPrompt.userChoice;
+            if (choice && choice.outcome === 'accepted') {
+              showToast('Installing Ice Buddy...');
+            }
+            deferredInstallPrompt = null;
+          } catch (err) {
+            openInstallModal();
+          }
+        } else {
+          openInstallModal();
+        }
+      });
+      document.getElementById('close-install-btn').addEventListener('click', closeInstallModal);
+      document.getElementById('done-install-btn').addEventListener('click', closeInstallModal);
+
+      // =========================================================================
+      // 13. INITIALIZE
+      // =========================================================================
+      loadPersistentState();
+      setupPWAManifest();
+      syncSlidersToUnit();
+      updatePaceSplitsUI();
+      renderStopwatchThrows();
+      switchTab('calculator');
+      render();
+    })();
+  </script>
+</body>
+</html>
